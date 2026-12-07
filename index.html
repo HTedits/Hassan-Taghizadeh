@@ -3,31 +3,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>حسن تقی‌زاده — تدوینگر تخصصی ویدیوهای کوتاه و موشن‌دیزاینر | Hassan Taghizadeh</title>
+  <title>حسن تقی‌زاده — ادمین اینستاگرام، تدوینگر ریلز و موشن دیزاینر</title>
   <!-- Load Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Load Google Fonts: Vazirmatn (FA), Plus Jakarta Sans (EN), & JetBrains Mono -->
+  <!-- Load Persian & Latin Fonts: Vazirmatn, Inter, Plus Jakarta Sans & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <script>
     tailwind.config = {
       theme: {
         extend: {
           fontFamily: {
-            sans: ['Vazirmatn', 'Plus Jakarta Sans', 'system-ui', '-apple-system', 'sans-serif'],
-            display: ['Vazirmatn', 'Plus Jakarta Sans', 'system-ui', 'sans-serif'],
-            en: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
-            fa: ['Vazirmatn', 'system-ui', 'sans-serif'],
-            mono: ['JetBrains Mono', 'monospace'],
+            sans: ['Vazirmatn', 'Inter', 'system-ui', 'sans-serif'],
+            display: ['Vazirmatn', 'Plus Jakarta Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'Vazirmatn', 'monospace'],
           },
           colors: {
             obsidian: {
-              950: '#08070d',
-              900: '#0d0b14',
-              850: '#12101d',
-              800: '#181526',
+              950: '#07070b',
+              900: '#0c0c13',
+              850: '#11111b',
+              800: '#161624',
             },
             brand: {
               300: '#d8b4fe',
@@ -45,40 +43,30 @@
   </script>
 
   <style>
-    /* Base Dark Obsidian Canvas & Subtle Grid */
+    /* بوم تیره اوبسیدین با شبکه ظریف و هاله‌های بنفش ملایم */
     body {
-      background-color: #08070d;
+      background-color: #07070b;
       color: #f4f4f8;
       overflow-x: hidden;
-      transition: font-family 0.2s ease;
-    }
-
-    html[lang="en"] body {
-      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-    }
-
-    html[lang="fa"] body {
-      font-family: 'Vazirmatn', system-ui, -apple-system, sans-serif;
     }
 
     .bg-grid-pattern {
       background-size: 44px 44px;
-      background-image: 
-        linear-gradient(to right, rgba(168, 85, 247, 0.045) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(168, 85, 247, 0.045) 1px, transparent 1px);
+      background-image:
+        linear-gradient(to right, rgba(168, 85, 247, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(168, 85, 247, 0.05) 1px, transparent 1px);
     }
 
-    /* Ambient Purple Glow Orbs */
     .ambient-glow-1 {
-      background: radial-gradient(circle, rgba(124, 58, 237, 0.22) 0%, rgba(124, 58, 237, 0) 70%);
-    }
-    .ambient-glow-2 {
-      background: radial-gradient(circle, rgba(168, 85, 247, 0.14) 0%, rgba(168, 85, 247, 0) 70%);
+      background: radial-gradient(circle, rgba(124, 58, 237, 0.24) 0%, rgba(124, 58, 237, 0) 70%);
     }
 
-    /* Sleek Glassmorphism Surfaces */
+    .ambient-glow-2 {
+      background: radial-gradient(circle, rgba(168, 85, 247, 0.15) 0%, rgba(168, 85, 247, 0) 70%);
+    }
+
     .glass-card {
-      background: linear-gradient(145deg, rgba(255, 255, 255, 0.04) 0%, rgba(255, 255, 255, 0.015) 100%);
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.042) 0%, rgba(255, 255, 255, 0.015) 100%);
       border: 1px solid rgba(255, 255, 255, 0.08);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
@@ -86,24 +74,23 @@
     }
 
     .glass-card:hover {
-      border-color: rgba(168, 85, 247, 0.42);
-      box-shadow: 0 20px 45px -18px rgba(124, 58, 237, 0.28);
+      border-color: rgba(168, 85, 247, 0.45);
+      box-shadow: 0 20px 45px -18px rgba(124, 58, 237, 0.3);
       transform: translateY(-2px);
     }
 
-    /* Gradient Typography */
     .text-gradient-purple {
       background: linear-gradient(135deg, #ffffff 0%, #e9d5ff 48%, #a855f7 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
 
-    /* Custom Scrollbar */
+    /* اسکرول‌بار سفارشی */
     ::-webkit-scrollbar {
       width: 8px;
     }
     ::-webkit-scrollbar-track {
-      background: #08070d;
+      background: #07070b;
     }
     ::-webkit-scrollbar-thumb {
       background: #27223a;
@@ -112,50 +99,33 @@
     ::-webkit-scrollbar-thumb:hover {
       background: #7c3aed;
     }
-
-    .wave-bar {
-      transform-origin: center;
-      transition: height 0.2s ease, background-color 0.2s ease;
-    }
-
-    /* Smooth Language Cross-Fade */
-    #pageTransitionWrapper {
-      transition: opacity 0.22s cubic-bezier(0.22, 1, 0.36, 1), transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
-      will-change: opacity, transform;
-    }
-
-    #pageTransitionWrapper.lang-switching {
-      opacity: 0.12;
-      transform: translateY(4px);
-    }
   </style>
 </head>
 <body class="font-sans antialiased selection:bg-brand-600/40 selection:text-white relative">
 
-  <!-- Background Grid & Ambient Radial Glows -->
+  <!-- پس‌زمینه شبکه‌ای و نورهای محیطی بنفش -->
   <div class="fixed inset-0 bg-grid-pattern pointer-events-none z-0"></div>
-  <div class="fixed -top-40 -right-32 w-[540px] h-[540px] rounded-full ambient-glow-1 pointer-events-none z-0"></div>
+  <div class="fixed -top-40 -right-32 w-[560px] h-[560px] rounded-full ambient-glow-1 pointer-events-none z-0"></div>
   <div class="fixed top-1/3 -left-40 w-[520px] h-[520px] rounded-full ambient-glow-2 pointer-events-none z-0"></div>
 
-  <!-- Toast Notification Banner (Logical Start Edge) -->
+  <!-- پیامک اعلان کپی و ذخیره -->
   <div
     id="toastBanner"
-    class="fixed bottom-5 start-5 z-50 hidden items-center gap-3 px-4 py-3 rounded-2xl bg-obsidian-800/95 border border-brand-500/40 text-sm text-white shadow-2xl backdrop-blur-md"
+    class="fixed bottom-5 left-5 z-50 hidden items-center gap-3 px-4 py-3 rounded-2xl bg-obsidian-800/95 border border-brand-500/40 text-sm text-white shadow-2xl backdrop-blur-md"
     role="status"
     aria-live="polite"
   >
     <span class="w-2 h-2 rounded-full bg-brand-400 animate-ping"></span>
-    <span id="toastMessage">در حافظه کپی شد</span>
+    <span id="toastMessage">کپی شد</span>
   </div>
 
-  <div id="pageTransitionWrapper">
-  <!-- Sticky Navigation Bar -->
+  <!-- نوار ناوبری چسبان -->
   <header class="sticky top-0 z-40 w-full bg-obsidian-950/80 backdrop-blur-xl border-b border-white/[0.07]">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-3">
-      <!-- Brand Identity: Custom SVG HT Monogram + Bilingual Name -->
-      <a href="#top" class="flex items-center gap-3 group focus:outline-none min-w-0">
-        <div class="relative w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-white/[0.03] border border-white/10 group-hover:border-brand-500/50 flex items-center justify-center p-1.5 transition shrink-0">
-          <svg viewBox="0 0 120 100" class="w-full h-full overflow-visible" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="HT Monogram">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-4">
+      <!-- هویت برند: نشان اختصاصی HT + حسن تقی‌زاده -->
+      <a href="#top" class="flex items-center gap-3.5 group focus:outline-none">
+        <div class="relative w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-white/[0.03] border border-white/10 group-hover:border-brand-500/50 flex items-center justify-center p-1.5 transition">
+          <svg viewBox="0 0 120 100" class="w-full h-full overflow-visible" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="لوگوی HT">
             <defs>
               <linearGradient id="htPurpleGrad" x1="10" y1="15" x2="110" y2="85" gradientUnits="userSpaceOnUse">
                 <stop offset="0%" stop-color="#581c87" />
@@ -167,81 +137,60 @@
                 <stop offset="100%" stop-color="#d8b4fe" />
               </linearGradient>
             </defs>
-            <!-- Left Vertical Stem of H -->
             <rect x="12" y="16" width="16" height="68" rx="1.5" fill="url(#htPurpleGrad)" />
-            <!-- Right Stem of H (Upper & Lower) -->
             <rect x="48" y="16" width="16" height="26" rx="1.5" fill="url(#htPurpleGrad)" />
             <rect x="48" y="56" width="16" height="28" rx="1.5" fill="url(#htPurpleGrad)" />
-            <!-- Horizontal Filmstrip Bridge of H -->
             <rect x="12" y="42" width="54" height="15" rx="1" fill="url(#htPurpleGrad)" />
-            <!-- Filmstrip Perforations -->
-            <rect x="18" y="46.5" width="3" height="6" rx="0.6" fill="#08070d" />
-            <rect x="26" y="46.5" width="3" height="6" rx="0.6" fill="#08070d" />
-            <rect x="34" y="46.5" width="3" height="6" rx="0.6" fill="#08070d" />
-            <rect x="42" y="46.5" width="3" height="6" rx="0.6" fill="#08070d" />
-            <rect x="50" y="46.5" width="3" height="6" rx="0.6" fill="#08070d" />
-            <!-- Top Bar & Vertical Stem of T (Split by Diagonal Timeline Cut) -->
+            <rect x="18" y="46.5" width="3" height="6" rx="0.6" fill="#07070b" />
+            <rect x="26" y="46.5" width="3" height="6" rx="0.6" fill="#07070b" />
+            <rect x="34" y="46.5" width="3" height="6" rx="0.6" fill="#07070b" />
+            <rect x="42" y="46.5" width="3" height="6" rx="0.6" fill="#07070b" />
+            <rect x="50" y="46.5" width="3" height="6" rx="0.6" fill="#07070b" />
             <polygon points="56,16 86,16 74,28 56,28" fill="url(#htPurpleGrad)" />
             <polygon points="94,16 108,16 108,28 82,28" fill="#a855f7" />
             <polygon points="78,34 94,20 94,84 78,84" fill="url(#htPurpleGrad)" />
-            <!-- Sharp Diagonal Timeline Cut Line -->
             <polygon points="34,92 98,8 100,10 38,93" fill="url(#htSlashGrad)" />
           </svg>
         </div>
 
-        <div class="leading-tight truncate">
-          <span data-i18n="brandPrimary" class="block font-display font-bold text-sm sm:text-base tracking-tight text-white truncate">
+        <div class="leading-tight">
+          <span class="block font-display font-bold text-sm sm:text-base tracking-tight text-white">
             حسن تقی‌زاده
           </span>
-          <span data-i18n="brandSecondary" class="block text-[11px] font-mono tracking-wide text-brand-400 truncate">
-            Hassan Taghizadeh
+          <span class="block text-[11px] font-medium text-brand-400">
+            ادمین اینستاگرام، تدوینگر ریلز و موشن
           </span>
         </div>
       </a>
 
-      <!-- Center Nav Links -->
-      <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-zinc-400" aria-label="Main Navigation">
-        <a href="#about" data-i18n="navAbout" class="hover:text-white transition">درباره من</a>
-        <a href="#expertise" data-i18n="navSkills" class="hover:text-white transition">مهارت‌ها</a>
-        <a href="#showcase" data-i18n="navShowcase" class="hover:text-white transition">نمونه‌کارها</a>
-        <a href="#contact" data-i18n="navContact" class="hover:text-white transition">تماس با من</a>
+      <!-- لینک‌های ناوبری -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-zinc-400" aria-label="ناوبری اصلی">
+        <a href="#workflow" class="hover:text-white transition">خدمات ادمینی</a>
+        <a href="#calculator" class="hover:text-white transition">پلن و رشد پیج</a>
+        <a href="#experience" class="hover:text-white transition">سوابق و نمونه‌ها</a>
+        <a href="#contact" class="hover:text-white transition">تماس مستقیم</a>
       </nav>
 
-      <!-- Right Controls: Language Toggle Pill + Telegram Pill + Email Copy CTA -->
-      <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
-        <!-- Prominent Language Switcher Pill -->
-        <button
-          type="button"
-          id="langToggleBtn"
-          onclick="toggleLanguage()"
-          aria-label="Switch language between Persian and English"
-          class="inline-flex items-center gap-1 p-1 rounded-full bg-white/[0.05] hover:bg-white/[0.08] border border-brand-500/40 text-xs font-semibold transition cursor-pointer shadow-inner"
-        >
-          <span id="langPillFa" class="px-2.5 py-1 rounded-full bg-brand-600 text-white font-fa transition">فا</span>
-          <span id="langPillEn" class="px-2.5 py-1 rounded-full text-zinc-400 font-en transition">EN</span>
-        </button>
-
-        <!-- Telegram Quick Link -->
+      <!-- دکمه‌های سریع -->
+      <div class="flex items-center gap-2.5">
         <a
           href="https://t.me/noah_xcx"
           target="_blank"
           rel="noopener noreferrer"
+          class="hidden sm:inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-700/15 hover:bg-brand-700/25 border border-brand-500/30 text-xs font-mono text-brand-300 transition"
           dir="ltr"
-          class="hidden md:inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-700/15 hover:bg-brand-700/25 border border-brand-500/30 text-xs font-mono font-medium text-brand-300 transition"
-          title="Telegram: @noah_xcx"
         >
           <span class="w-2 h-2 rounded-full bg-brand-400 animate-pulse"></span>
           <span>@noah_xcx</span>
         </a>
 
-        <!-- Copy Email Quick CTA -->
         <button
           type="button"
-          onclick="copyEmailAction()"
-          class="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-brand-700 hover:bg-brand-600 text-white shadow-lg shadow-brand-700/25 transition cursor-pointer"
+          onclick="copyText('hesentaqi@gmail.com', 'ایمیل کپی شد: hesentaqi@gmail.com')"
+          class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-brand-700 hover:bg-brand-600 text-white shadow-lg shadow-brand-700/25 transition cursor-pointer"
         >
-          <span data-i18n="navCopyEmail">کپی ایمیل</span>
-          <svg class="w-3.5 h-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <span>کپی ایمیل</span>
+          <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
           </svg>
         </button>
@@ -251,156 +200,114 @@
 
   <main id="top" class="relative z-10">
 
-    <!-- HERO SECTION -->
+    <!-- بخش هیرو: تمرکز بر ادمینی اینستاگرام، ریتنشن، ریلز، تقویم محتوایی و هویت بصری -->
     <section class="max-w-6xl mx-auto px-4 sm:px-6 pt-12 pb-16 sm:pt-20 sm:pb-24">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
 
-        <!-- Hero Editorial Intro -->
         <div class="lg:col-span-7 space-y-6">
           <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-xs font-medium text-brand-300">
-            <span class="w-1.5 h-1.5 rounded-full bg-brand-400 shrink-0"></span>
-            <span data-i18n="heroBadge">تدوینگر تخصصی ویدیوهای کوتاه • اینستاگرام ریلز و یوتیوب شورتس</span>
+            <span class="w-2 h-2 rounded-full bg-brand-400"></span>
+            <span>مدیریت حرفه‌ای پیج اینستاگرام • تولید ریلز وایرال • موشن گرافیک</span>
           </div>
 
-          <div class="space-y-2">
-            <h1 data-i18n="heroName" class="font-display font-black text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-[1.15] text-gradient-purple">
-              حسن تقی‌زاده
-            </h1>
-            <p data-i18n="heroSubtitle" class="font-display font-bold text-xl sm:text-2xl text-white/90">
-              تدوین‌گر خلاق ویدیوهای کوتاه، موشن‌گرافیست و طراح ریتم بصری
-            </p>
-          </div>
+          <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.35rem] tracking-tight leading-[1.2] text-gradient-purple">
+            پیج اینستاگرام شما را به یک موتور رشد، ریتنشن و اعتماد تبدیل می‌کنم.
+          </h1>
 
-          <p id="heroBioDisplay" class="text-base sm:text-lg text-zinc-300/90 leading-relaxed max-w-2xl">
-            تدوینگر خلاق با تمرکز اختصاصی بر ساخت و ویرایش ویدیوهای کوتاه برای اینستاگرام ریلز، یوتیوب شورتس و تیک‌تاک. توانمند در خلق قلاب‌های آغازین (Hook) جذاب در ثانیه‌های نخست، کنترل ریتم تند و پویای ویدیو، کات‌های هماهنگ با ضرباهنگ و طراحی زیرنویس‌های داینامیک و تعاملی به هدف افزایش نرخ نگهداشت مخاطب (Retention)، ارتقای انگیجمنت و رشد بازدیدها.
+          <p id="heroBioDisplay" class="text-base sm:text-lg text-zinc-300/95 leading-[1.85] max-w-2xl">
+            من <strong class="text-white font-bold">حسن تقی‌زاده</strong> هستم؛ ادمین اینستاگرام، تدوینگر تخصصی ریلز و شورت‌فرم و موشن دیزاینر. با ترکیب <span class="text-white font-medium">هوک‌های جذب مخاطب در ثانیه‌های اول</span>، <span class="text-white font-medium">تقویم محتوایی هدفمند</span>، <span class="text-white font-medium">تدوین ریتمیک با After Effects</span> و <span class="text-white font-medium">طراحی بصری با Photoshop</span>، پیج را از تولید محتوای پراکنده به رشد مداوم بازدید، تعامل و مخاطب واقعی می‌رسانم.
           </p>
 
-          <!-- Primary & Secondary Actions -->
+          <!-- دکمه‌های اقدام اصلی -->
           <div class="flex flex-wrap items-center gap-3.5 pt-2">
+            <a
+              href="#calculator"
+              class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl text-sm font-bold bg-gradient-to-l from-brand-700 to-brand-500 hover:from-brand-600 hover:to-brand-400 text-white shadow-xl shadow-brand-700/30 transition"
+            >
+              <span>رزرو مدیریت پیج و انتخاب پلن</span>
+              <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+              </svg>
+            </a>
+
             <a
               href="https://drive.google.com/drive/folders/1cL2bBRByJIbJAJJCkclyeZa-DS50RTVg?usp=share_link"
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl text-sm font-semibold bg-gradient-to-l from-brand-700 to-brand-500 hover:from-brand-600 hover:to-brand-400 text-white shadow-xl shadow-brand-700/30 transition"
+              class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl text-sm font-semibold bg-white/[0.04] hover:bg-white/[0.08] text-brand-200 border border-brand-500/30 transition"
             >
-              <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.1">
+              <svg class="w-4 h-4 shrink-0 text-brand-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
                 <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
               </svg>
-              <span data-i18n="heroPrimaryCta">آرشیو کامل در گوگل درایو</span>
-              <svg class="w-3.5 h-3.5 opacity-85 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-              </svg>
+              <span>مشاهده نمونه‌کارها در گوگل درایو</span>
             </a>
 
-            <a
-              href="#contact"
-              data-i18n="heroSecondaryCta"
-              class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl text-sm font-semibold bg-white/[0.04] hover:bg-white/[0.08] text-zinc-200 border border-white/10 transition"
+            <button
+              type="button"
+              onclick="openBioEditorModal()"
+              class="inline-flex items-center justify-center gap-1.5 px-4 py-3.5 rounded-2xl text-xs font-medium text-zinc-400 hover:text-brand-300 hover:bg-white/[0.03] border border-transparent hover:border-white/10 transition cursor-pointer"
             >
-              ارتباط و سفارش پروژه
-            </a>
+              <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+              </svg>
+              <span>ویرایش معرفی</span>
+            </button>
           </div>
 
-          <!-- Compact Discipline Tags -->
-          <div class="pt-4 flex flex-wrap items-center gap-2 text-xs text-zinc-300">
-            <span data-i18n="tagAe" class="px-3 py-1.5 rounded-lg bg-white/[0.03] border border-white/[0.07]">تخصصی افتر افکت (After Effects)</span>
-            <span data-i18n="tagSubs" class="px-3 py-1.5 rounded-lg bg-white/[0.03] border border-white/[0.07]">زیرنویس داینامیک و تعاملی</span>
-            <span data-i18n="tagSound" class="px-3 py-1.5 rounded-lg bg-white/[0.03] border border-white/[0.07]">طراحی صدا و SFX</span>
-            <span data-i18n="tagColor" class="px-3 py-1.5 rounded-lg bg-white/[0.03] border border-white/[0.07]">اصلاح رنگ و نور</span>
+          <!-- برچسب‌های تخصص کلیدی -->
+          <div class="pt-3 flex flex-wrap items-center gap-2 text-xs text-zinc-300">
+            <span class="px-3 py-1.5 rounded-lg bg-white/[0.03] border border-white/[0.08]">ادمین محتوا و رشد اینستاگرام</span>
+            <span class="px-3 py-1.5 rounded-lg bg-white/[0.03] border border-white/[0.08]">سناریونویسی هوک و ریتنشن</span>
+            <span class="px-3 py-1.5 rounded-lg bg-white/[0.03] border border-white/[0.08]">تخصص کامل After Effects &amp; Photoshop</span>
+            <span class="px-3 py-1.5 rounded-lg bg-white/[0.03] border border-white/[0.08]">ساند دیزاین و کالر گریدینگ</span>
           </div>
         </div>
 
-        <!-- Interactive Timeline & Retention Card -->
+        <!-- کارت بصری داشبورد رشد اینستاگرام و چرخه ریتنشن -->
         <div class="lg:col-span-5">
           <div class="glass-card rounded-3xl p-5 sm:p-6 relative overflow-hidden">
-            <!-- Top Window Bar -->
             <div class="flex items-center justify-between pb-4 mb-5 border-b border-white/[0.07]">
               <div class="flex items-center gap-2">
                 <span class="w-2.5 h-2.5 rounded-full bg-brand-500"></span>
                 <span class="w-2.5 h-2.5 rounded-full bg-white/20"></span>
                 <span class="w-2.5 h-2.5 rounded-full bg-white/20"></span>
-                <span class="ms-2 text-xs font-mono text-zinc-400" dir="ltr">REEL_CUT_60S.aep</span>
+                <span class="mr-2 text-xs font-mono text-zinc-400">IG_GROWTH_SYSTEM.plan</span>
               </div>
-              <span id="timecodeDisplay" dir="ltr" class="text-xs font-mono font-semibold text-brand-300 bg-brand-500/15 px-2.5 py-1 rounded-md border border-brand-500/25">
-                00:00 — 00:03
+              <span class="text-xs font-medium text-brand-300 bg-brand-500/15 px-2.5 py-1 rounded-md border border-brand-500/25">
+                آماده تحویل پیج
               </span>
             </div>
 
-            <!-- Interactive Stage Preview -->
-            <div class="rounded-2xl bg-obsidian-950/90 border border-white/[0.07] p-4 mb-5">
-              <div class="flex items-center justify-between gap-2 text-[11px] text-zinc-400 mb-3">
-                <span data-i18n="timelineHeader">ساختار مهندسی نگهداشت مخاطب (۰۰:۰۰ تا ۰۱:۰۰)</span>
-                <span id="activePhaseBadge" class="text-brand-300 font-semibold shrink-0">قفل توجه در ۳ ثانیه اول</span>
+            <div class="space-y-3.5">
+              <div class="p-3.5 rounded-2xl bg-obsidian-950/90 border border-white/[0.07] flex items-start justify-between gap-3">
+                <div>
+                  <span class="block text-xs font-bold text-white">۱. قلاب آغازین (۰ تا ۳ ثانیه)</span>
+                  <span class="block text-xs text-zinc-400 mt-1 leading-relaxed">جلوگیری از اسکرول با هوک بصری، تیتر پویا و ضربه صوتی دقیق</span>
+                </div>
+                <span class="text-xs font-mono text-brand-300 bg-brand-500/10 px-2 py-1 rounded-lg shrink-0">HOOK</span>
               </div>
 
-              <!-- 4 Interactive Phase Selector Pills -->
-              <div class="grid grid-cols-2 gap-2 mb-4">
-                <button
-                  type="button"
-                  onclick="selectTimelinePhase('hook')"
-                  id="phaseBtn-hook"
-                  data-i18n="phaseBtnHook"
-                  class="phase-btn px-2.5 py-2 rounded-xl text-xs font-medium bg-brand-600/30 border border-brand-400/50 text-white transition cursor-pointer text-start"
-                >
-                  ۱. هوک آغازین (۰ تا ۳ ثانیه)
-                </button>
-                <button
-                  type="button"
-                  onclick="selectTimelinePhase('pacing')"
-                  id="phaseBtn-pacing"
-                  data-i18n="phaseBtnPacing"
-                  class="phase-btn px-2.5 py-2 rounded-xl text-xs font-medium bg-white/[0.03] border border-white/10 text-zinc-400 hover:text-white transition cursor-pointer text-start"
-                >
-                  ۲. ضرباهنگ و کات‌های داینامیک
-                </button>
-                <button
-                  type="button"
-                  onclick="selectTimelinePhase('motion')"
-                  id="phaseBtn-motion"
-                  data-i18n="phaseBtnMotion"
-                  class="phase-btn px-2.5 py-2 rounded-xl text-xs font-medium bg-white/[0.03] border border-white/10 text-zinc-400 hover:text-white transition cursor-pointer text-start"
-                >
-                  ۳. موشن گرافیک و زیرنویس تعاملی
-                </button>
-                <button
-                  type="button"
-                  onclick="selectTimelinePhase('sound')"
-                  id="phaseBtn-sound"
-                  data-i18n="phaseBtnSound"
-                  class="phase-btn px-2.5 py-2 rounded-xl text-xs font-medium bg-white/[0.03] border border-white/10 text-zinc-400 hover:text-white transition cursor-pointer text-start"
-                >
-                  ۴. طراحی صدا و جمع‌بندی
-                </button>
+              <div class="p-3.5 rounded-2xl bg-obsidian-950/90 border border-white/[0.07] flex items-start justify-between gap-3">
+                <div>
+                  <span class="block text-xs font-bold text-white">۲. تدوین ریتمیک و ساب‌تایتل داینامیک</span>
+                  <span class="block text-xs text-zinc-400 mt-1 leading-relaxed">کات‌های همگام با لحن و بیت، موشن‌گرافیک و زیرنویس خوانا و تعاملی</span>
+                </div>
+                <span class="text-xs font-mono text-brand-300 bg-brand-500/10 px-2 py-1 rounded-lg shrink-0">REELS</span>
               </div>
 
-              <!-- Dynamic Phase Description -->
-              <p id="phaseDescription" class="text-xs sm:text-sm text-zinc-300 leading-relaxed min-h-[4.25rem]">
-                ایجاد قلاب بصری و کلامی قدرتمند در ثانیه‌های نخست همراه با حرکت دوربین، تایپوگرافی سریع و ضربه صوتی برای جلوگیری از رد کردن ویدیو.
-              </p>
+              <div class="p-3.5 rounded-2xl bg-obsidian-950/90 border border-white/[0.07] flex items-start justify-between gap-3">
+                <div>
+                  <span class="block text-xs font-bold text-white">۳. تقویم محتوایی و تعامل هوشمند</span>
+                  <span class="block text-xs text-zinc-400 mt-1 leading-relaxed">چیدمان منظم ریلز و استوری، رصد ترندهای صدا و الگوریتم، افزایش سیو و شیر</span>
+                </div>
+                <span class="text-xs font-mono text-brand-300 bg-brand-500/10 px-2 py-1 rounded-lg shrink-0">GROWTH</span>
+              </div>
             </div>
 
-            <!-- Stylized Multi-Track Timeline Tracks -->
-            <div class="space-y-2.5">
-              <div class="flex items-center justify-between text-[11px] text-zinc-500">
-                <span><span data-i18n="trackVideoLabel">لایه ویدیو و موشن</span> • <span dir="ltr" class="font-mono">V2</span></span>
-                <span dir="ltr" class="font-mono">00:00 — 01:00 • 9:16</span>
-              </div>
-              <div class="grid grid-cols-12 gap-1.5 h-6">
-                <div data-i18n="trackSegHook" class="col-span-3 rounded-md bg-brand-500/40 border border-brand-400/50 flex items-center justify-center px-1.5 text-[10px] font-medium text-brand-200 truncate">هوک ۰–۳ث</div>
-                <div data-i18n="trackSegCuts" class="col-span-3 rounded-md bg-brand-700/35 border border-brand-500/35 flex items-center justify-center px-1.5 text-[10px] font-medium text-zinc-200 truncate">کات ریتمیک</div>
-                <div data-i18n="trackSegMotion" class="col-span-4 rounded-md bg-brand-600/35 border border-brand-400/40 flex items-center justify-center px-1.5 text-[10px] font-medium text-brand-200 truncate">موشن و زیرنویس</div>
-                <div data-i18n="trackSegOutro" class="col-span-2 rounded-md bg-brand-800/45 border border-brand-500/30 flex items-center justify-center px-1 text-[10px] font-medium text-zinc-300 truncate">پایان</div>
-              </div>
-
-              <div class="flex items-center justify-between text-[11px] text-zinc-500 pt-1">
-                <span><span data-i18n="trackAudioLabel">لایه صدا و افکت‌های صوتی</span> • <span dir="ltr" class="font-mono">A1</span></span>
-                <span dir="ltr" class="font-mono">-6 dB MASTER</span>
-              </div>
-              <!-- Audio Waveform Bars -->
-              <div id="waveformContainer" dir="ltr" class="h-10 rounded-xl bg-white/[0.02] border border-white/[0.06] px-3 flex items-center justify-between gap-1">
-                <!-- Populated by JS -->
-              </div>
+            <div class="mt-5 pt-4 border-t border-white/[0.07] flex items-center justify-between text-xs">
+              <span class="text-zinc-400">تجربه همکاری شاخص:</span>
+              <span class="font-semibold text-brand-300">بزنگاه احسان انصاری و پیج‌های محتوایی</span>
             </div>
           </div>
         </div>
@@ -408,185 +315,207 @@
       </div>
     </section>
 
-    <!-- ABOUT & CREDENTIALS SECTION -->
-    <section id="about" class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20 border-t border-white/[0.06]">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-
-        <!-- Section Heading & Credentials Cards -->
-        <div class="lg:col-span-5 space-y-5">
-          <div class="inline-flex items-center gap-2 text-xs font-semibold text-brand-400">
-            <span class="w-6 h-px bg-brand-500"></span>
-            <span data-i18n="aboutKicker">درباره من و سوابق تحصیلی</span>
-          </div>
-          <h2 data-i18n="aboutHeading" class="font-display font-bold text-3xl sm:text-4xl tracking-tight text-white">
-            ترکیب نگاه گرافیکی با ریتم مدرن تدوین.
-          </h2>
-          <p data-i18n="aboutLead" class="text-sm text-zinc-400 leading-relaxed">
-            بهره‌گیری از اصول ترکیب‌بندی بصری در کنار تکنیک‌های روز پست‌پروداکشن برای ساخت ویدیوهای کوتاه اثرگذار.
-          </p>
-
-          <!-- Key Credentials Cards -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
-            <!-- Featured Collaboration Card -->
-            <div class="glass-card rounded-2xl p-4 sm:col-span-2 border-brand-500/35">
-              <span data-i18n="credCollabLabel" class="block text-[11px] font-semibold text-brand-400 mb-1">همکاری شاخص</span>
-              <span data-i18n="credCollabTitle" class="block text-sm font-bold text-white">همکاری با بزنگاه احسان انصاری</span>
-              <span data-i18n="credCollabDesc" class="block text-xs text-zinc-400 mt-1 leading-relaxed">
-                تدوین ویدیوهای کوتاه، ریتم‌سازی دقیق، زیرنویس‌های داینامیک و پرداخت بصری برای افزایش نگهداشت مخاطب
-              </span>
-            </div>
-
-            <!-- University Education -->
-            <div class="glass-card rounded-2xl p-4 sm:col-span-2">
-              <span data-i18n="credEduLabel" class="block text-[11px] font-semibold text-brand-400 mb-1">تحصیلات دانشگاهی</span>
-              <span data-i18n="credEduTitle" class="block text-sm font-semibold text-white">دانشجوی رشته تدوین (ترم ۳) — دانشگاه جامع علمی کاربردی واحد ۴۸</span>
-            </div>
-
-            <!-- Graphic Diploma -->
-            <div class="glass-card rounded-2xl p-4">
-              <span data-i18n="credArtLabel" class="block text-[11px] font-semibold text-brand-400 mb-1">پایه هنری</span>
-              <span data-i18n="credArtTitle" class="block text-sm font-semibold text-white">دیپلم گرافیک</span>
-              <span data-i18n="credArtDesc" class="block text-xs text-zinc-400 mt-1">پایه و اساس دید هنری و ترکیب‌بندی بصری</span>
-            </div>
-
-            <!-- Languages -->
-            <div class="glass-card rounded-2xl p-4">
-              <span data-i18n="credLangLabel" class="block text-[11px] font-semibold text-brand-400 mb-1">زبان‌ها</span>
-              <span data-i18n="credLangTitle" class="block text-sm font-semibold text-white">فارسی (زبان مادری)</span>
-              <span data-i18n="credLangDesc" class="block text-xs text-zinc-300 mt-1">مسلط به زبان انگلیسی و آلمانی</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Detailed Personal Description Cards (Based on Resume) -->
-        <div class="lg:col-span-7 space-y-4">
-          <div class="glass-card rounded-2xl p-6 sm:p-7 space-y-4">
-            <div class="flex items-center justify-between gap-2">
-              <h3 data-i18n="aboutCard1Title" class="font-display font-bold text-lg text-white">تخصص در ویدیوهای کوتاه و ریتنشن</h3>
-              <span data-i18n="aboutCard1Badge" class="text-xs font-medium text-brand-300 bg-brand-500/10 px-3 py-1 rounded-full border border-brand-500/20 shrink-0">فرمت‌های ۱ دقیقه‌ای</span>
-            </div>
-            <p data-i18n="aboutCard1Body" class="text-sm sm:text-base text-zinc-300 leading-relaxed">
-              تدوینگر خلاق با تمرکز اختصاصی بر ساخت و ویرایش ویدیوهای کوتاه برای <span class="text-white font-semibold">اینستاگرام ریلز</span>، <span class="text-white font-semibold">یوتیوب شورتس</span> و <span class="text-white font-semibold">تیک‌تاک</span>. من با طراحی قلاب‌های آغازین جذاب در ثانیه‌های نخست، کنترل ضرباهنگ تند و پویا و اجرای زیرنویس‌های داینامیک، ویدیوهایی می‌سازم که مخاطب را تا ثانیه آخر همراه نگه می‌دارد و نرخ تعامل و بازدید را به‌طور چشمگیری افزایش می‌دهد.
-            </p>
-          </div>
-
-          <div class="glass-card rounded-2xl p-6 sm:p-7 space-y-4">
-            <div class="flex items-center justify-between gap-2">
-              <h3 data-i18n="aboutCard2Title" class="font-display font-bold text-lg text-white">موشن گرافیک، اصلاح رنگ و طراحی صدا</h3>
-              <span class="text-xs font-mono text-brand-300 bg-brand-500/10 px-3 py-1 rounded-full border border-brand-500/20 shrink-0" dir="ltr">After Effects &amp; PS</span>
-            </div>
-            <p data-i18n="aboutCard2Body" class="text-sm sm:text-base text-zinc-300 leading-relaxed">
-              با تسلط کامل بر <span class="text-white font-semibold">ادوبی افتر افکت (After Effects)</span> و <span class="text-white font-semibold">ادوبی فتوشاپ (Photoshop)</span>، پروژه‌ها را فراتر از یک کات ساده می‌برم؛ از موشن گرافیک و تایپوگرافی متحرک گرفته تا ترنزیشن‌های خلاقانه، ترکیب‌بندی سه‌بعدی، اصلاح رنگ و نور سینمایی و طراحی افکت‌های صوتی فضاساز متناسب با ریتم کلام و موسیقی.
-            </p>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- SKILLS & TOOLS GRID -->
-    <section id="expertise" class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20 border-t border-white/[0.06]">
+    <!-- بخش ۲: فرآیند کار و تحویل‌داده های ادمینی اینستاگرام -->
+    <section id="workflow" class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20 border-t border-white/[0.06]">
       <div class="max-w-2xl mb-10 sm:mb-12">
-        <div class="inline-flex items-center gap-2 text-xs font-semibold text-brand-400 mb-3">
+        <div class="inline-flex items-center gap-2 text-xs font-bold text-brand-400 mb-3">
           <span class="w-6 h-px bg-brand-500"></span>
-          <span data-i18n="skillsKicker">مهارت‌ها و ابزارهای تخصصی</span>
+          <span>چطور پیج شما را مدیریت و رشد می‌دهم؟</span>
         </div>
-        <h2 data-i18n="skillsHeading" class="font-display font-bold text-3xl sm:text-4xl tracking-tight text-white">
-          مهندسی دقیق هر فریم برای حداکثر تأثیرگذاری.
+        <h2 class="font-display font-bold text-3xl sm:text-4xl tracking-tight text-white">
+          خدمات و خروجی‌های ادمینی اینستاگرام
         </h2>
+        <p class="text-sm sm:text-base text-zinc-400 mt-3 leading-relaxed">
+          صاحبان پیج، برندها و تولیدکنندگان محتوا به جای هماهنگی با چند فرد پراکنده، یک سیستم منسجم از ایده و سناریو تا تدوین، هویت بصری و رشد پیج دریافت می‌کنند.
+        </p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-        <!-- Skill 1: After Effects -->
-        <div class="glass-card rounded-2xl p-6 space-y-3.5">
-          <div class="w-11 h-11 rounded-xl bg-brand-600/20 border border-brand-500/30 flex items-center justify-center text-brand-300">
-            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M7 4v16M17 4v16M3 8h4m10 0h4M3 12h18M3 16h4m10 0h4M4 20h16a1 1 0 001-1V5a1 1 0 00-1-1H4a1 1 0 00-1 1v14a1 1 0 001 1z" />
-            </svg>
+        <!-- کارت ۱ -->
+        <div class="glass-card rounded-2xl p-6 space-y-3">
+          <div class="w-11 h-11 rounded-xl bg-brand-600/20 border border-brand-500/30 flex items-center justify-center text-brand-300 font-mono text-sm font-bold">
+            01
           </div>
-          <h3 data-i18n="skill1Title" class="font-display font-bold text-lg text-white">ادوبی افتر افکت (After Effects)</h3>
-          <p data-i18n="skill1Desc" class="text-sm text-zinc-400 leading-relaxed">
-            موشن گرافیک، انیمیشن متن، ترنزیشن‌های خلاقانه و ترکیب‌بندی سه‌بعدی به‌صورت کاملاً تخصصی برای ویدیوهای مدرن.
+          <h3 class="font-display font-bold text-lg text-white">تدوین ریلز و استوری</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            ساخت ریلزهای کوتاه و پرفشار (مناسب اینستاگرام، یوتیوب شورتز و تیک‌تاک) با کات‌های دقیق کلامی، ترنزیشن‌های خلاقانه، طراحی صدا و زیرنویس‌های داینامیک هم‌راستا با لحن محتوا.
           </p>
         </div>
 
-        <!-- Skill 2: Photoshop -->
-        <div class="glass-card rounded-2xl p-6 space-y-3.5">
-          <div class="w-11 h-11 rounded-xl bg-brand-600/20 border border-brand-500/30 flex items-center justify-center text-brand-300">
-            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-            </svg>
+        <!-- کارت ۲ -->
+        <div class="glass-card rounded-2xl p-6 space-y-3">
+          <div class="w-11 h-11 rounded-xl bg-brand-600/20 border border-brand-500/30 flex items-center justify-center text-brand-300 font-mono text-sm font-bold">
+            02
           </div>
-          <h3 data-i18n="skill2Title" class="font-display font-bold text-lg text-white">ادوبی فتوشاپ (Photoshop)</h3>
-          <p data-i18n="skill2Desc" class="text-sm text-zinc-400 leading-relaxed">
-            طراحی تامبنیل، ترکیب‌بندی بصری و آماده‌سازی المان‌های گرافیکی لایه‌باز برای استفاده در صحنه‌های موشن.
+          <h3 class="font-display font-bold text-lg text-white">طراحی کاور و هویت بصری</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            طراحی کاورهای کلیک‌خور برای ریلز، کاورهای هایلایت، اصلاح رنگ و نور حرفه‌ای و ترکیب‌بندی بصری یکپارچه با تکیه بر دیپلم گرافیک و تسلط بر فتوشاپ و افتر افکت.
           </p>
         </div>
 
-        <!-- Skill 3: Color Grading -->
-        <div class="glass-card rounded-2xl p-6 space-y-3.5">
-          <div class="w-11 h-11 rounded-xl bg-brand-600/20 border border-brand-500/30 flex items-center justify-center text-brand-300">
-            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01" />
-            </svg>
+        <!-- کارت ۳ -->
+        <div class="glass-card rounded-2xl p-6 space-y-3">
+          <div class="w-11 h-11 rounded-xl bg-brand-600/20 border border-brand-500/30 flex items-center justify-center text-brand-300 font-mono text-sm font-bold">
+            03
           </div>
-          <h3 data-i18n="skill3Title" class="font-display font-bold text-lg text-white">اصلاح رنگ و نور (Color Grading)</h3>
-          <p data-i18n="skill3Desc" class="text-sm text-zinc-400 leading-relaxed">
-            تنظیم کنتراست، تونالیته سینمایی و یکپارچه‌سازی رنگ برای خلق هویت بصری چشم‌نواز در تمام پلان‌ها.
+          <h3 class="font-display font-bold text-lg text-white">تقویم محتوایی و سناریونویسی هوک</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            چیدمان تقویم انتشار منظم، نوشتن قلاب‌های آغازین (Hook) برای ثانیه‌های اول و طراحی سناریوهای کوتاه برای افزایش نرخ ماندگاری مخاطب و تبدیل بازدیدکننده به دنبال‌کننده.
           </p>
         </div>
 
-        <!-- Skill 4: Sound Design -->
-        <div class="glass-card rounded-2xl p-6 space-y-3.5">
-          <div class="w-11 h-11 rounded-xl bg-brand-600/20 border border-brand-500/30 flex items-center justify-center text-brand-300">
-            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3" />
-            </svg>
+        <!-- کارت ۴ -->
+        <div class="glass-card rounded-2xl p-6 space-y-3">
+          <div class="w-11 h-11 rounded-xl bg-brand-600/20 border border-brand-500/30 flex items-center justify-center text-brand-300 font-mono text-sm font-bold">
+            04
           </div>
-          <h3 data-i18n="skill4Title" class="font-display font-bold text-lg text-white">طراحی صدا (Sound Design)</h3>
-          <p data-i18n="skill4Desc" class="text-sm text-zinc-400 leading-relaxed">
-            افکت‌های صوتی فضاساز، سینک ضرباهنگ و میکس تمیز صدا برای تقویت حس و ریتم هر برش ویدیویی.
+          <h3 class="font-display font-bold text-lg text-white">مدیریت تعامل و رشد پیج</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            تحلیل رفتار مخاطب، رصد مداوم موزیک‌ها، سبک‌ها و ترندهای نوظهور و بهینه‌سازی ساختار محتوا متناسب با الگوریتم اینستاگرام برای رشد پایدار ویو، سیو، کامنت و شیر.
           </p>
         </div>
 
-        <!-- Skill 5: Dynamic Subtitles -->
-        <div class="glass-card rounded-2xl p-6 space-y-3.5">
-          <div class="w-11 h-11 rounded-xl bg-brand-600/20 border border-brand-500/30 flex items-center justify-center text-brand-300">
-            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z" />
-            </svg>
+        <!-- کارت ۵ -->
+        <div class="glass-card rounded-2xl p-6 space-y-3 md:col-span-2">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="w-11 h-11 rounded-xl bg-brand-600/20 border border-brand-500/30 flex items-center justify-center text-brand-300 font-mono text-sm font-bold">
+              05
+            </div>
+            <span class="text-xs font-medium text-brand-300 bg-brand-500/10 px-3 py-1 rounded-full border border-brand-500/20">
+              تجربه عملی متنوع
+            </span>
           </div>
-          <h3 data-i18n="skill5Title" class="font-display font-bold text-lg text-white">زیرنویس داینامیک و تعاملی</h3>
-          <p data-i18n="skill5Desc" class="text-sm text-zinc-400 leading-relaxed">
-            تایپوگرافی متحرک هماهنگ با لحن ویدیو برای افزایش خوانایی، درگیری بصری و نرخ نگهداشت مخاطب.
-          </p>
-        </div>
-
-        <!-- Skill 6: Platform Strategy & Algorithm -->
-        <div class="glass-card rounded-2xl p-6 space-y-3.5">
-          <div class="w-11 h-11 rounded-xl bg-brand-600/20 border border-brand-500/30 flex items-center justify-center text-brand-300">
-            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
-            </svg>
-          </div>
-          <h3 data-i18n="skill6Title" class="font-display font-bold text-lg text-white">استراتژی پلتفرم‌ها و الگوریتم</h3>
-          <p data-i18n="skill6Desc" class="text-sm text-zinc-400 leading-relaxed">
-            شناخت سازوکار اینستاگرام، یوتیوب شورتس و تیک‌تاک و رصد مستمر ترندها برای ساخت هوک‌های وایرال.
+          <h3 class="font-display font-bold text-lg text-white">همکاری با پیج‌های آموزشی، روانشناسی، برندها و تولیدکنندگان محتوا</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            تجربه همکاری با تولیدکنندگان محتوا و یوتیوبرها، تدوین تخصصی و تحلیلی برای پیج‌های روانشناسی با حفظ لحن مناسب و زیرنویس خوانا، و سابقه همکاری با <strong class="text-zinc-200 font-semibold">بزنگاه احسان انصاری</strong> در تولید و تدوین محتوای کوتاه.
           </p>
         </div>
       </div>
     </section>
 
-    <!-- EXPERIENCE & PORTFOLIO SHOWCASE GRID -->
-    <section id="showcase" class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20 border-t border-white/[0.06]">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 sm:mb-12">
-        <div>
-          <div class="inline-flex items-center gap-2 text-xs font-semibold text-brand-400 mb-3">
-            <span class="w-6 h-px bg-brand-500"></span>
-            <span data-i18n="showcaseKicker">سوابق کاری و ویترین نمونه‌کارها</span>
+    <!-- بخش ۳: انتخابگر تعاملی پلن مدیریت پیج و ارسال سریع بریف -->
+    <section id="calculator" class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20 border-t border-white/[0.06]">
+      <div class="max-w-2xl mb-10">
+        <div class="inline-flex items-center gap-2 text-xs font-bold text-brand-400 mb-3">
+          <span class="w-6 h-px bg-brand-500"></span>
+          <span>انتخاب مدل همکاری و بریف پیج</span>
+        </div>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl tracking-tight text-white">
+          سبک همکاری مناسب پیج خود را انتخاب کنید
+        </h2>
+        <p class="text-sm sm:text-base text-zinc-400 mt-2.5 leading-relaxed">
+          نوع پیج و سطح نیاز خود را مشخص کنید تا چارچوب پیشنهادی ادمینی و محتوا را ببینید و متن بریف آماده را یک‌کلیکی برای من بفرستید.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <!-- ستون انتخابگر -->
+        <div class="lg:col-span-7 glass-card rounded-3xl p-6 sm:p-7 space-y-6">
+          <div>
+            <label class="block text-xs font-bold text-zinc-300 mb-3">۱. دسته‌بندی پیج شما چیست؟</label>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5" id="nicheSelector">
+              <button type="button" data-niche="آموزشی و روانشناسی" onclick="selectNiche(this)" class="niche-btn text-right px-4 py-3 rounded-xl text-xs sm:text-sm font-medium bg-brand-600/25 border border-brand-400/50 text-white transition cursor-pointer">
+                آموزشی، روانشناسی و تحلیلی
+              </button>
+              <button type="button" data-niche="تولیدکننده محتوا و یوتیوبر" onclick="selectNiche(this)" class="niche-btn text-right px-4 py-3 rounded-xl text-xs sm:text-sm font-medium bg-white/[0.03] border border-white/10 text-zinc-300 hover:text-white transition cursor-pointer">
+                تولیدکننده محتوا و کریتور
+              </button>
+              <button type="button" data-niche="برند و کسب‌وکار" onclick="selectNiche(this)" class="niche-btn text-right px-4 py-3 rounded-xl text-xs sm:text-sm font-medium bg-white/[0.03] border border-white/10 text-zinc-300 hover:text-white transition cursor-pointer">
+                برند و کسب‌وکار اینستاگرامی
+              </button>
+              <button type="button" data-niche="سرگرمی، ترند و موشن" onclick="selectNiche(this)" class="niche-btn text-right px-4 py-3 rounded-xl text-xs sm:text-sm font-medium bg-white/[0.03] border border-white/10 text-zinc-300 hover:text-white transition cursor-pointer">
+                ترند، سوشال و موشن‌محور
+              </button>
+            </div>
           </div>
-          <h2 data-i18n="showcaseHeading" class="font-display font-bold text-3xl sm:text-4xl tracking-tight text-white">
-            پروژه‌های منتخب و فضاهای تخصصی
+
+          <div>
+            <label class="block text-xs font-bold text-zinc-300 mb-3">۲. مدل همکاری مورد نظر را انتخاب کنید:</label>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5" id="packageSelector">
+              <button type="button" data-pkg="reel-pack" onclick="selectPackage('reel-pack')" class="pkg-btn text-right p-3.5 rounded-2xl bg-white/[0.03] border border-white/10 text-zinc-300 hover:text-white transition cursor-pointer">
+                <span class="block text-sm font-bold">پکیج ریلز و موشن</span>
+                <span class="block text-[11px] text-zinc-400 mt-1">تدوین، هوک، ساب‌تایتل و کاور</span>
+              </button>
+              <button type="button" data-pkg="full-admin" onclick="selectPackage('full-admin')" class="pkg-btn text-right p-3.5 rounded-2xl bg-brand-600/25 border border-brand-400/50 text-white transition cursor-pointer">
+                <span class="block text-sm font-bold">ادمین کامل رشد پیج</span>
+                <span class="block text-[11px] text-brand-200 mt-1">تقویم، ریلز، استوری و تعامل</span>
+              </button>
+              <button type="button" data-pkg="custom-audit" onclick="selectPackage('custom-audit')" class="pkg-btn text-right p-3.5 rounded-2xl bg-white/[0.03] border border-white/10 text-zinc-300 hover:text-white transition cursor-pointer">
+                <span class="block text-sm font-bold">مشاوره و تدوین سفارشی</span>
+                <span class="block text-[11px] text-zinc-400 mt-1">بررسی پیج و پروژه اختصاصی</span>
+              </button>
+            </div>
+          </div>
+
+          <div>
+            <label for="pageHandleInput" class="block text-xs font-bold text-zinc-300 mb-2">۳. آیدی پیج یا توضیح کوتاه شما (اختیاری):</label>
+            <input
+              id="pageHandleInput"
+              type="text"
+              oninput="updateBriefPreview()"
+              placeholder="مثلاً @mybrand یا هدف ما افزایش بازدید ریلز و جذب مشتری است..."
+              class="w-full rounded-xl bg-obsidian-950/90 border border-white/15 px-4 py-2.5 text-sm text-white placeholder:text-zinc-500 focus:outline-none focus:border-brand-500"
+            />
+          </div>
+        </div>
+
+        <!-- ستون پیش‌نمایش پیشنهاد و ارسال بریف -->
+        <div class="lg:col-span-5 glass-card rounded-3xl p-6 sm:p-7 space-y-5 border-brand-500/30">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold text-brand-300">پیشنهاد اجرایی برای پیج شما</span>
+            <span id="pkgBadge" class="text-xs font-mono text-brand-200 bg-brand-500/20 px-2.5 py-1 rounded-full border border-brand-400/30">
+              FULL ADMIN
+            </span>
+          </div>
+
+          <h3 id="pkgTitle" class="font-display font-bold text-xl text-white">
+            مدیریت کامل محتوا و رشد پیج اینستاگرام
+          </h3>
+
+          <ul id="pkgDeliverables" class="space-y-2.5 text-xs sm:text-sm text-zinc-300 leading-relaxed">
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-400 shrink-0"></span>چیدمان تقویم محتوایی و سناریونویسی هوک‌های آغازین</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-400 shrink-0"></span>تدوین ریلزهای ریتمیک با After Effects، ساند دیزاین و ساب‌تایتل داینامیک</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-400 shrink-0"></span>طراحی کاور، استوری‌های تعاملی و مدیریت تعامل و ترندها</li>
+          </ul>
+
+          <div class="p-3.5 rounded-2xl bg-obsidian-950/90 border border-white/[0.07]">
+            <span class="block text-[11px] font-bold text-zinc-400 mb-1.5">متن آماده ارسال بریف:</span>
+            <p id="briefTextPreview" class="text-xs text-zinc-200 leading-relaxed">
+              سلام حسن جان، برای پیج «آموزشی و روانشناسی» دنبال همکاری در مدل «ادمین کامل رشد پیج» هستم.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2.5 pt-1">
+            <button
+              type="button"
+              onclick="copyBriefText()"
+              class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-l from-brand-700 to-brand-500 hover:from-brand-600 hover:to-brand-400 text-white shadow-lg shadow-brand-700/25 transition cursor-pointer"
+            >
+              <span>کپی متن بریف</span>
+            </button>
+            <a
+              href="https://t.me/noah_xcx"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl text-xs sm:text-sm font-semibold bg-white/[0.05] hover:bg-white/[0.1] text-brand-200 border border-brand-500/30 transition"
+            >
+              <span>ارسال در تلگرام</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- بخش ۴: سوابق همکاری، تحصیلات و نمونه‌کارهای قابل ویرایش -->
+    <section id="experience" class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20 border-t border-white/[0.06]">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <div class="inline-flex items-center gap-2 text-xs font-bold text-brand-400 mb-3">
+            <span class="w-6 h-px bg-brand-500"></span>
+            <span>سوابق اجرایی و نمونه‌کارها</span>
+          </div>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl tracking-tight text-white">
+            تجربه‌های واقعی در تولید و تدوین
           </h2>
         </div>
 
@@ -595,23 +524,39 @@
             href="https://drive.google.com/drive/folders/1cL2bBRByJIbJAJJCkclyeZa-DS50RTVg?usp=share_link"
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-brand-600 hover:bg-brand-500 text-white shadow-lg shadow-brand-700/25 transition w-fit"
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-brand-600 hover:bg-brand-500 text-white transition"
           >
-            <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.1">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z" />
-            </svg>
-            <span data-i18n="showcaseOpenDriveBtn">باز کردن پوشه گوگل درایو</span>
+            <span>پوشه نمونه‌کارها (Drive)</span>
           </a>
+          <button
+            type="button"
+            onclick="openProjectModal()"
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-brand-700/25 hover:bg-brand-700/40 text-brand-200 border border-brand-500/40 transition cursor-pointer"
+          >
+            <span>+ افزودن نمونه‌کار</span>
+          </button>
         </div>
       </div>
 
-      <!-- Cards Grid -->
       <div id="projectsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-5">
-        <!-- Rendered dynamically by JS -->
+        <!-- رندر داینامیک با جاوااسکریپت -->
+      </div>
+
+      <!-- نوار سوابق تحصیلی و زبان‌ها -->
+      <div class="mt-8 glass-card rounded-2xl p-5 sm:p-6 flex flex-col md:flex-row md:items-center justify-between gap-4 text-xs sm:text-sm text-zinc-300">
+        <div class="space-y-1">
+          <span class="block font-bold text-white">تحصیلات و پشتوانه هنری</span>
+          <span class="block text-zinc-400">دانشجوی ترم ۳ رشته تدوین (دانشگاه جامع علمی کاربردی، واحد ۴۸) • دیپلم گرافیک</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="px-3 py-1 rounded-full bg-brand-500/15 border border-brand-500/30 text-brand-200 font-medium">تسلط به زبان انگلیسی</span>
+          <span class="px-3 py-1 rounded-full bg-brand-500/15 border border-brand-500/30 text-brand-200 font-medium">تسلط به زبان آلمانی</span>
+          <span class="px-3 py-1 rounded-full bg-white/[0.04] border border-white/10 text-zinc-300">تهران — منطقه ۳ (جردن)</span>
+        </div>
       </div>
     </section>
 
-    <!-- CONTACT SECTION -->
+    <!-- بخش ۵: راه‌های ارتباط مستقیم -->
     <section id="contact" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24 border-t border-white/[0.06]">
       <div class="glass-card rounded-3xl p-7 sm:p-12 relative overflow-hidden">
         <div class="absolute -left-20 -bottom-20 w-80 h-80 rounded-full ambient-glow-1 pointer-events-none"></div>
@@ -619,23 +564,23 @@
         <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <div class="lg:col-span-6 space-y-5">
             <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-500/15 border border-brand-500/30 text-xs font-medium text-brand-300">
-              <span data-i18n="contactBadge">ارسال مستقیم با کیفیت اصلی</span>
+              <span>ارتباط سریع و مستقیم</span>
             </div>
-            <h2 data-i18n="contactHeading" class="font-display font-bold text-3xl sm:text-4xl tracking-tight text-white">
-              آماده ارتقای کیفیت ویدیوهای کوتاه شما هستم
+            <h2 class="font-display font-bold text-3xl sm:text-4xl tracking-tight text-white">
+              برای سپردن مدیریت پیج یا سفارش تدوین پیام بدهید
             </h2>
-            <p data-i18n="contactBody" class="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-xl">
-              فایل ویدیوهای منتخب نمونه‌کار به‌صورت مستقیم و با کیفیت اصلی در گوگل درایو قرار داده شده‌اند تا کیفیت تصویر، ریتم تدوین و صداگذاری بدون افت کیفیت شبکه‌های اجتماعی قابل ارزیابی باشد.
+            <p class="text-sm sm:text-base text-zinc-300 leading-relaxed">
+              فایل‌های منتخب نمونه‌کار به‌صورت مستقیم و با کیفیت اصلی ارسال می‌شوند تا دقت تصویر، ریتم تدوین، موشن و صداگذاری را بدون افت کیفیت بررسی کنید.
             </p>
-            <div class="pt-1 flex flex-wrap items-center gap-3">
+            <div class="pt-1">
               <a
                 href="https://drive.google.com/drive/folders/1cL2bBRByJIbJAJJCkclyeZa-DS50RTVg?usp=share_link"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 px-5 py-3 rounded-2xl text-xs sm:text-sm font-semibold bg-gradient-to-l from-brand-700 to-brand-500 hover:from-brand-600 hover:to-brand-400 text-white shadow-lg shadow-brand-700/25 transition"
+                class="inline-flex items-center gap-2 px-5 py-3 rounded-2xl text-xs sm:text-sm font-bold bg-gradient-to-l from-brand-700 to-brand-500 hover:from-brand-600 hover:to-brand-400 text-white shadow-lg shadow-brand-700/25 transition"
               >
-                <span data-i18n="contactDriveCta">مشاهده نمونه‌کارها در گوگل درایو</span>
-                <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <span>باز کردن پوشه نمونه‌کار در گوگل درایو</span>
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
                 </svg>
               </a>
@@ -643,8 +588,8 @@
           </div>
 
           <div class="lg:col-span-6 space-y-3">
-            <!-- Telegram Card -->
-            <div class="w-full p-4 rounded-2xl bg-obsidian-950/80 hover:bg-obsidian-900 border border-brand-500/30 hover:border-brand-400/70 flex items-center justify-between gap-3 transition group">
+            <!-- تلگرام -->
+            <div class="w-full p-4 rounded-2xl bg-obsidian-950/85 hover:bg-obsidian-900 border border-brand-500/35 hover:border-brand-400/70 flex items-center justify-between gap-3 transition group">
               <a href="https://t.me/noah_xcx" target="_blank" rel="noopener noreferrer" class="min-w-0 flex-1 flex items-center gap-3 focus:outline-none">
                 <div class="w-9 h-9 rounded-xl bg-brand-600/20 border border-brand-500/30 flex items-center justify-center text-brand-300 shrink-0">
                   <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -652,76 +597,50 @@
                   </svg>
                 </div>
                 <div class="min-w-0">
-                  <span data-i18n="contactTelegramLabel" class="block text-[11px] font-medium text-brand-400">تلگرام (سریع‌ترین پاسخ‌گویی)</span>
-                  <span dir="ltr" class="block text-sm sm:text-base font-mono font-semibold text-white group-hover:text-brand-300 transition truncate text-start">@noah_xcx</span>
+                  <span class="block text-[11px] font-medium text-brand-400">تلگرام (سریع‌ترین پاسخ)</span>
+                  <span class="block text-sm sm:text-base font-bold text-white group-hover:text-brand-300 transition truncate" dir="ltr">@noah_xcx</span>
                 </div>
               </a>
               <div class="flex items-center gap-2 shrink-0">
-                <a
-                  href="https://t.me/noah_xcx"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  data-i18n="contactTelegramOpen"
-                  class="px-3 py-1.5 rounded-lg text-xs font-medium bg-brand-600 text-white hover:bg-brand-500 transition"
-                >
-                  باز کردن تلگرام
+                <a href="https://t.me/noah_xcx" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg text-xs font-medium bg-brand-600 text-white hover:bg-brand-500 transition">
+                  باز کردن
                 </a>
-                <button
-                  type="button"
-                  onclick="copyTelegramAction()"
-                  data-i18n="contactTelegramCopy"
-                  class="px-3 py-1.5 rounded-lg text-xs font-medium bg-brand-600/20 text-brand-300 hover:bg-brand-600 hover:text-white transition cursor-pointer"
-                >
-                  کپی آیدی
+                <button type="button" onclick="copyText('@noah_xcx', 'آیدی تلگرام کپی شد: @noah_xcx')" class="px-2.5 py-1.5 rounded-lg text-xs font-medium bg-brand-600/20 text-brand-300 hover:bg-brand-600 hover:text-white transition cursor-pointer">
+                  کپی
                 </button>
               </div>
             </div>
 
-            <!-- Email Card -->
-            <div class="w-full p-4 rounded-2xl bg-obsidian-950/80 hover:bg-obsidian-900 border border-white/10 hover:border-brand-500/50 flex items-center justify-between gap-3 transition group">
+            <!-- ایمیل -->
+            <div class="w-full p-4 rounded-2xl bg-obsidian-950/85 hover:bg-obsidian-900 border border-white/10 hover:border-brand-500/50 flex items-center justify-between gap-3 transition group">
               <a href="mailto:hesentaqi@gmail.com" class="min-w-0 flex-1 focus:outline-none">
-                <span data-i18n="contactEmailLabel" class="block text-[11px] font-medium text-zinc-400">ایمیل</span>
-                <span dir="ltr" class="block text-sm sm:text-base font-mono font-semibold text-white group-hover:text-brand-300 transition truncate text-start">hesentaqi@gmail.com</span>
+                <span class="block text-[11px] font-medium text-zinc-400">پست الکترونیک</span>
+                <span class="block text-sm sm:text-base font-bold text-white group-hover:text-brand-300 transition truncate" dir="ltr">hesentaqi@gmail.com</span>
               </a>
-              <button
-                type="button"
-                onclick="copyEmailAction()"
-                data-i18n="contactEmailCopy"
-                class="px-3 py-1.5 rounded-lg text-xs font-medium bg-brand-600/20 text-brand-300 hover:bg-brand-600 hover:text-white transition shrink-0 cursor-pointer"
-              >
-                کپی ایمیل
+              <button type="button" onclick="copyText('hesentaqi@gmail.com', 'ایمیل کپی شد!')" class="px-2.5 py-1.5 rounded-lg text-xs font-medium bg-brand-600/20 text-brand-300 hover:bg-brand-600 hover:text-white transition shrink-0 cursor-pointer">
+                کپی
               </button>
             </div>
 
-            <!-- Phone Card -->
-            <div class="w-full p-4 rounded-2xl bg-obsidian-950/80 hover:bg-obsidian-900 border border-white/10 hover:border-brand-500/50 flex items-center justify-between gap-3 transition group">
+            <!-- شماره تماس -->
+            <div class="w-full p-4 rounded-2xl bg-obsidian-950/85 hover:bg-obsidian-900 border border-white/10 hover:border-brand-500/50 flex items-center justify-between gap-3 transition group">
               <a href="tel:09394150290" class="min-w-0 flex-1 focus:outline-none">
-                <span data-i18n="contactPhoneLabel" class="block text-[11px] font-medium text-zinc-400">شماره تماس مستقیم</span>
-                <span dir="ltr" class="block text-sm sm:text-base font-mono font-semibold text-white group-hover:text-brand-300 transition text-start">09394150290</span>
+                <span class="block text-[11px] font-medium text-zinc-400">شماره تماس مستقیم</span>
+                <span class="block text-sm sm:text-base font-bold text-white group-hover:text-brand-300 transition font-mono" dir="ltr">09394150290</span>
               </a>
-              <button
-                type="button"
-                onclick="copyPhoneAction()"
-                data-i18n="contactPhoneCopy"
-                class="px-3 py-1.5 rounded-lg text-xs font-medium bg-brand-600/20 text-brand-300 hover:bg-brand-600 hover:text-white transition shrink-0 cursor-pointer"
-              >
-                کپی شماره
+              <button type="button" onclick="copyText('09394150290', 'شماره تماس کپی شد!')" class="px-2.5 py-1.5 rounded-lg text-xs font-medium bg-brand-600/20 text-brand-300 hover:bg-brand-600 hover:text-white transition shrink-0 cursor-pointer">
+                کپی
               </button>
             </div>
 
-            <!-- Google Drive Direct Card -->
-            <a
-              href="https://drive.google.com/drive/folders/1cL2bBRByJIbJAJJCkclyeZa-DS50RTVg?usp=share_link"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="w-full p-4 rounded-2xl bg-obsidian-950/60 hover:bg-obsidian-900 border border-white/[0.08] hover:border-brand-500/50 flex items-center justify-between gap-3 transition group"
-            >
+            <!-- موقعیت -->
+            <div class="p-4 rounded-2xl bg-obsidian-950/50 border border-white/[0.07] flex items-center justify-between gap-3">
               <div>
-                <span data-i18n="contactDriveArchiveLabel" class="block text-[11px] font-medium text-zinc-400">آرشیو نمونه‌کارها</span>
-                <span data-i18n="contactDriveArchiveTitle" class="block text-sm font-semibold text-zinc-100 group-hover:text-brand-300 transition">پوشه گوگل درایو (کیفیت اصلی)</span>
+                <span class="block text-[11px] font-medium text-zinc-400">محل سکونت و همکاری</span>
+                <span class="block text-sm font-medium text-zinc-200">تهران، منطقه ۳ (جردن)</span>
               </div>
-              <span data-i18n="contactDriveArchiveArrow" class="text-xs font-semibold text-brand-400 shrink-0">مشاهده ←</span>
-            </a>
+              <span class="text-xs font-medium text-brand-400">دورکاری و حضوری</span>
+            </div>
           </div>
         </div>
       </div>
@@ -729,543 +648,170 @@
 
   </main>
 
-  <!-- Minimal Bilingual Footer -->
+  <!-- فوتر -->
   <footer class="relative z-10 border-t border-white/[0.06] py-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500">
       <div class="flex items-center gap-2.5">
         <span class="w-2 h-2 rounded-full bg-brand-500"></span>
-        <span data-i18n="footerName" class="font-semibold text-zinc-300">حسن تقی‌زاده</span>
+        <span class="font-semibold text-zinc-300">حسن تقی‌زاده</span>
         <span>•</span>
-        <span data-i18n="footerRole">تدوینگر تخصصی ویدیوهای کوتاه</span>
+        <span>ادمین اینستاگرام، تدوینگر ریلز و موشن دیزاینر</span>
       </div>
       <div class="flex flex-wrap items-center justify-center gap-4">
-        <a href="https://drive.google.com/drive/folders/1cL2bBRByJIbJAJJCkclyeZa-DS50RTVg?usp=share_link" target="_blank" rel="noopener noreferrer" data-i18n="footerDrive" class="text-brand-300 hover:text-white transition">گوگل درایو</a>
+        <a href="https://drive.google.com/drive/folders/1cL2bBRByJIbJAJJCkclyeZa-DS50RTVg?usp=share_link" target="_blank" rel="noopener noreferrer" class="text-brand-300 hover:text-white transition">گوگل درایو</a>
         <span>•</span>
-        <a href="https://t.me/noah_xcx" target="_blank" rel="noopener noreferrer" class="text-zinc-400 hover:text-brand-300 transition">
-          <span data-i18n="footerTelegram">تلگرام</span> (<span dir="ltr" class="font-mono">@noah_xcx</span>)
-        </a>
+        <a href="https://t.me/noah_xcx" target="_blank" rel="noopener noreferrer" class="text-zinc-400 hover:text-brand-300 transition" dir="ltr">@noah_xcx</a>
         <span>•</span>
-        <a href="mailto:hesentaqi@gmail.com" dir="ltr" class="text-zinc-400 hover:text-brand-300 font-mono transition">hesentaqi@gmail.com</a>
+        <a href="mailto:hesentaqi@gmail.com" class="text-zinc-400 hover:text-brand-300 transition" dir="ltr">hesentaqi@gmail.com</a>
         <span>•</span>
-        <a href="tel:09394150290" dir="ltr" class="text-zinc-400 hover:text-brand-300 font-mono transition">09394150290</a>
+        <a href="tel:09394150290" class="text-zinc-400 hover:text-brand-300 font-mono transition" dir="ltr">09394150290</a>
       </div>
     </div>
   </footer>
+
+  <!-- مودال ویرایش متن معرفی -->
+  <div id="bioModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm" role="dialog" aria-modal="true">
+    <div class="w-full max-w-lg rounded-3xl bg-obsidian-900 border border-white/15 p-6 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="font-display font-bold text-lg text-white">ویرایش متن معرفی</h3>
+        <button type="button" onclick="closeBioEditorModal()" class="text-zinc-400 hover:text-white p-1 cursor-pointer">✕</button>
+      </div>
+      <textarea id="bioTextarea" rows="4" class="w-full rounded-2xl bg-obsidian-950 border border-white/15 p-3.5 text-sm text-white focus:outline-none focus:border-brand-500"></textarea>
+      <div class="flex items-center justify-between pt-2">
+        <button type="button" onclick="resetDefaultBio()" class="text-xs text-zinc-400 hover:text-brand-300 cursor-pointer">بازگردانی متن پیش‌فرض</button>
+        <div class="flex items-center gap-2">
+          <button type="button" onclick="closeBioEditorModal()" class="px-4 py-2 rounded-xl text-xs font-semibold text-zinc-300 hover:bg-white/5 cursor-pointer">انصراف</button>
+          <button type="button" onclick="saveCustomBio()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-brand-600 hover:bg-brand-500 text-white cursor-pointer">ذخیره تغییرات</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- مودال افزودن نمونه‌کار -->
+  <div id="projectModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm" role="dialog" aria-modal="true">
+    <div class="w-full max-w-lg rounded-3xl bg-obsidian-900 border border-white/15 p-6 shadow-2xl">
+      <div class="flex items-center justify-between mb-4">
+        <h3 class="font-display font-bold text-lg text-white">افزودن نمونه‌کار یا تجربه جدید</h3>
+        <button type="button" onclick="closeProjectModal()" class="text-zinc-400 hover:text-white p-1 cursor-pointer">✕</button>
+      </div>
+
+      <form onsubmit="handleAddProject(event)" class="space-y-4">
+        <div>
+          <label for="projTag" class="block text-xs font-medium text-zinc-400 mb-1.5">دسته‌بندی / پلتفرم</label>
+          <input id="projTag" type="text" required placeholder="مثلاً: مدیریت پیج و ریلز • آموزشی" class="w-full rounded-xl bg-obsidian-950 border border-white/15 px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-brand-500" />
+        </div>
+        <div>
+          <label for="projTitle" class="block text-xs font-medium text-zinc-400 mb-1.5">عنوان پروژه یا همکاری</label>
+          <input id="projTitle" type="text" required placeholder="مثلاً: رشد پیج آموزشی با ریلزهای موشن‌دار" class="w-full rounded-xl bg-obsidian-950 border border-white/15 px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-brand-500" />
+        </div>
+        <div>
+          <label for="projDesc" class="block text-xs font-medium text-zinc-400 mb-1.5">توضیح کوتاه</label>
+          <textarea id="projDesc" rows="3" required placeholder="هوک، تدوین، تقویم محتوایی یا نتیجه حاصل‌شده..." class="w-full rounded-xl bg-obsidian-950 border border-white/15 px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-brand-500"></textarea>
+        </div>
+        <div>
+          <label for="projUrl" class="block text-xs font-medium text-zinc-400 mb-1.5">لینک نمونه‌کار یا گوگل درایو (اختیاری)</label>
+          <input id="projUrl" type="url" placeholder="https://drive.google.com/..." class="w-full rounded-xl bg-obsidian-950 border border-white/15 px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-brand-500" />
+        </div>
+        <div class="flex items-center justify-end gap-2 pt-2">
+          <button type="button" onclick="closeProjectModal()" class="px-4 py-2 rounded-xl text-xs font-semibold text-zinc-300 hover:bg-white/5 cursor-pointer">انصراف</button>
+          <button type="submit" class="px-5 py-2.5 rounded-xl text-xs font-semibold bg-brand-600 hover:bg-brand-500 text-white cursor-pointer">ثبت در لیست</button>
+        </div>
+      </form>
+    </div>
   </div>
 
   <script>
-    const GOOGLE_DRIVE_PORTFOLIO_URL =
+    const GOOGLE_DRIVE_URL =
       'https://drive.google.com/drive/folders/1cL2bBRByJIbJAJJCkclyeZa-DS50RTVg?usp=share_link';
 
-    const STORAGE_LANG_KEY = 'ht_portfolio_lang_v1';
-
-    let currentLang = 'fa';
-    let activePhaseKey = 'hook';
-    let toastTimer = null;
-    let langTransitionTimer = null;
-
-    // Comprehensive Bilingual Dictionary (Persian FA & English EN)
-    const I18N = {
-      fa: {
-        pageTitle: 'حسن تقی‌زاده — تدوینگر تخصصی ویدیوهای کوتاه و موشن‌دیزاینر',
-        brandPrimary: 'حسن تقی‌زاده',
-        brandSecondary: 'Hassan Taghizadeh',
-        navAbout: 'درباره من',
-        navSkills: 'مهارت‌ها',
-        navShowcase: 'نمونه‌کارها',
-        navContact: 'تماس با من',
-        navCopyEmail: 'کپی ایمیل',
-
-        heroBadge: 'تدوینگر تخصصی ویدیوهای کوتاه • اینستاگرام ریلز و یوتیوب شورتس',
-        heroName: 'حسن تقی‌زاده',
-        heroSubtitle: 'تدوین‌گر خلاق ویدیوهای کوتاه، موشن‌گرافیست و طراح ریتم بصری',
-        heroDefaultBio:
-          'تدوینگر خلاق با تمرکز اختصاصی بر ساخت و ویرایش ویدیوهای کوتاه برای اینستاگرام ریلز، یوتیوب شورتس و تیک‌تاک. توانمند در خلق قلاب‌های آغازین (Hook) جذاب در ثانیه‌های نخست، کنترل ریتم تند و پویای ویدیو، کات‌های هماهنگ با ضرباهنگ و طراحی زیرنویس‌های داینامیک و تعاملی به هدف افزایش نرخ نگهداشت مخاطب (Retention)، ارتقای انگیجمنت و رشد بازدیدها.',
-        heroPrimaryCta: 'آرشیو کامل در گوگل درایو',
-        heroSecondaryCta: 'ارتباط و سفارش پروژه',
-
-        tagAe: 'تخصصی افتر افکت (After Effects)',
-        tagSubs: 'زیرنویس داینامیک و تعاملی',
-        tagSound: 'طراحی صدا و SFX',
-        tagColor: 'اصلاح رنگ و نور',
-
-        timelineHeader: 'ساختار مهندسی نگهداشت مخاطب (۰۰:۰۰ تا ۰۱:۰۰)',
-        phaseBtnHook: '۱. هوک آغازین (۰ تا ۳ ثانیه)',
-        phaseBtnPacing: '۲. ضرباهنگ و کات‌های داینامیک',
-        phaseBtnMotion: '۳. موشن گرافیک و زیرنویس تعاملی',
-        phaseBtnSound: '۴. طراحی صدا و جمع‌بندی',
-        trackVideoLabel: 'لایه ویدیو و موشن',
-        trackSegHook: 'هوک ۰–۳ث',
-        trackSegCuts: 'کات ریتمیک',
-        trackSegMotion: 'موشن و زیرنویس',
-        trackSegOutro: 'پایان',
-        trackAudioLabel: 'لایه صدا و افکت‌های صوتی',
-
-        aboutKicker: 'درباره من و سوابق تحصیلی',
-        aboutHeading: 'ترکیب نگاه گرافیکی با ریتم مدرن تدوین.',
-        aboutLead: 'بهره‌گیری از اصول ترکیب‌بندی بصری در کنار تکنیک‌های روز پست‌پروداکشن برای ساخت ویدیوهای کوتاه اثرگذار.',
-        credCollabLabel: 'همکاری شاخص',
-        credCollabTitle: 'همکاری با بزنگاه احسان انصاری',
-        credCollabDesc: 'تدوین ویدیوهای کوتاه، ریتم‌سازی دقیق، زیرنویس‌های داینامیک و پرداخت بصری برای افزایش نگهداشت مخاطب',
-        credEduLabel: 'تحصیلات دانشگاهی',
-        credEduTitle: 'دانشجوی رشته تدوین (ترم ۳) — دانشگاه جامع علمی کاربردی واحد ۴۸',
-        credArtLabel: 'پایه هنری',
-        credArtTitle: 'دیپلم گرافیک',
-        credArtDesc: 'پایه و اساس دید هنری و ترکیب‌بندی بصری',
-        credLangLabel: 'زبان‌ها',
-        credLangTitle: 'فارسی (زبان مادری)',
-        credLangDesc: 'مسلط به زبان انگلیسی و آلمانی',
-
-        aboutCard1Title: 'تخصص در ویدیوهای کوتاه و ریتنشن',
-        aboutCard1Badge: 'فرمت‌های ۱ دقیقه‌ای',
-        aboutCard1Body:
-          'تدوینگر خلاق با تمرکز اختصاصی بر ساخت و ویرایش ویدیوهای کوتاه برای <span class="text-white font-semibold">اینستاگرام ریلز</span>، <span class="text-white font-semibold">یوتیوب شورتس</span> و <span class="text-white font-semibold">تیک‌تاک</span>. من با طراحی قلاب‌های آغازین جذاب در ثانیه‌های نخست، کنترل ضرباهنگ تند و پویا و اجرای زیرنویس‌های داینامیک، ویدیوهایی می‌سازم که مخاطب را تا ثانیه آخر همراه نگه می‌دارد و نرخ تعامل و بازدید را به‌طور چشمگیری افزایش می‌دهد.',
-        aboutCard2Title: 'موشن گرافیک، اصلاح رنگ و طراحی صدا',
-        aboutCard2Body:
-          'با تسلط کامل بر <span class="text-white font-semibold">ادوبی افتر افکت (After Effects)</span> و <span class="text-white font-semibold">ادوبی فتوشاپ (Photoshop)</span>، پروژه‌ها را فراتر از یک کات ساده می‌برم؛ از موشن گرافیک و تایپوگرافی متحرک گرفته تا ترنزیشن‌های خلاقانه، ترکیب‌بندی سه‌بعدی، اصلاح رنگ و نور سینمایی و طراحی افکت‌های صوتی فضاساز متناسب با ریتم کلام و موسیقی.',
-
-        skillsKicker: 'مهارت‌ها و ابزارهای تخصصی',
-        skillsHeading: 'مهندسی دقیق هر فریم برای حداکثر تأثیرگذاری.',
-        skill1Title: 'ادوبی افتر افکت (After Effects)',
-        skill1Desc: 'موشن گرافیک، انیمیشن متن، ترنزیشن‌های خلاقانه و ترکیب‌بندی سه‌بعدی به‌صورت کاملاً تخصصی برای ویدیوهای مدرن.',
-        skill2Title: 'ادوبی فتوشاپ (Photoshop)',
-        skill2Desc: 'طراحی تامبنیل، ترکیب‌بندی بصری و آماده‌سازی المان‌های گرافیکی لایه‌باز برای استفاده در صحنه‌های موشن.',
-        skill3Title: 'اصلاح رنگ و نور (Color Grading)',
-        skill3Desc: 'تنظیم کنتراست، تونالیته سینمایی و یکپارچه‌سازی رنگ برای خلق هویت بصری چشم‌نواز در تمام پلان‌ها.',
-        skill4Title: 'طراحی صدا (Sound Design)',
-        skill4Desc: 'افکت‌های صوتی فضاساز، سینک ضرباهنگ و میکس تمیز صدا برای تقویت حس و ریتم هر برش ویدیویی.',
-        skill5Title: 'زیرنویس داینامیک و تعاملی',
-        skill5Desc: 'تایپوگرافی متحرک هماهنگ با لحن ویدیو برای افزایش خوانایی، درگیری بصری و نرخ نگهداشت مخاطب.',
-        skill6Title: 'استراتژی پلتفرم‌ها و الگوریتم',
-        skill6Desc: 'شناخت سازوکار اینستاگرام، یوتیوب شورتس و تیک‌تاک و رصد مستمر ترندها برای ساخت هوک‌های وایرال.',
-
-        showcaseKicker: 'سوابق کاری و ویترین نمونه‌کارها',
-        showcaseHeading: 'پروژه‌های منتخب و فضاهای تخصصی',
-        showcaseOpenDriveBtn: 'باز کردن پوشه گوگل درایو',
-
-        contactBadge: 'ارسال مستقیم با کیفیت اصلی',
-        contactHeading: 'آماده ارتقای کیفیت ویدیوهای کوتاه شما هستم',
-        contactBody:
-          'فایل ویدیوهای منتخب نمونه‌کار به‌صورت مستقیم و با کیفیت اصلی در گوگل درایو قرار داده شده‌اند تا کیفیت تصویر، ریتم تدوین و صداگذاری بدون افت کیفیت شبکه‌های اجتماعی قابل ارزیابی باشد.',
-        contactDriveCta: 'مشاهده نمونه‌کارها در گوگل درایو',
-        contactTelegramLabel: 'تلگرام (سریع‌ترین پاسخ‌گویی)',
-        contactTelegramOpen: 'باز کردن تلگرام',
-        contactTelegramCopy: 'کپی آیدی',
-        contactEmailLabel: 'ایمیل',
-        contactEmailCopy: 'کپی ایمیل',
-        contactPhoneLabel: 'شماره تماس مستقیم',
-        contactPhoneCopy: 'کپی شماره',
-        contactDriveArchiveLabel: 'آرشیو نمونه‌کارها',
-        contactDriveArchiveTitle: 'پوشه گوگل درایو (کیفیت اصلی)',
-        contactDriveArchiveArrow: 'مشاهده ←',
-
-        footerName: 'حسن تقی‌زاده',
-        footerRole: 'تدوینگر تخصصی ویدیوهای کوتاه',
-        footerDrive: 'گوگل درایو',
-        footerTelegram: 'تلگرام',
-
-        cardViewDefault: 'مشاهده نمونه‌کار',
-        cardRequestFile: 'درخواست فایل با کیفیت اصلی ←',
-
-        toastLangSwitched: 'زبان سایت به فارسی تغییر یافت',
-        toastEmailCopied: 'ایمیل کپی شد: hesentaqi@gmail.com',
-        toastPhoneCopied: 'شماره تماس کپی شد: 09394150290',
-        toastTelegramCopied: 'آیدی تلگرام کپی شد: @noah_xcx',
-      },
-
-      en: {
-        pageTitle: 'Hassan Taghizadeh — Short-Form Video Editor & Motion Designer',
-        brandPrimary: 'Hassan Taghizadeh',
-        brandSecondary: 'حسن تقی‌زاده',
-        navAbout: 'About',
-        navSkills: 'Skills',
-        navShowcase: 'Showcase',
-        navContact: 'Contact',
-        navCopyEmail: 'Copy Email',
-
-        heroBadge: 'Short-Form Video Specialist • Instagram Reels & YouTube Shorts',
-        heroName: 'Hassan Taghizadeh',
-        heroSubtitle: 'Creative Short-Form Video Editor, Motion Designer & Visual Rhythm Specialist',
-        heroDefaultBio:
-          'Creative video editor dedicated to crafting high-retention short-form content for Instagram Reels, YouTube Shorts, and TikTok. Specialized in designing scroll-stopping opening hooks in the first seconds, dynamic fast-paced rhythm, beat-matched cuts, and interactive kinetic subtitles engineered to maximize audience retention, engagement, and organic reach.',
-        heroPrimaryCta: 'Google Drive Archive',
-        heroSecondaryCta: 'Get in Touch',
-
-        tagAe: 'After Effects Specialist',
-        tagSubs: 'Dynamic & Interactive Captions',
-        tagSound: 'Sound Design & SFX',
-        tagColor: 'Color Grading & Lighting',
-
-        timelineHeader: 'Retention Engineering Structure (00:00 – 01:00)',
-        phaseBtnHook: '1. Opening Hook (0–3s)',
-        phaseBtnPacing: '2. Beat-Matched Rhythm & Cuts',
-        phaseBtnMotion: '3. Motion Graphics & Captions',
-        phaseBtnSound: '4. Sound Design & Finish',
-        trackVideoLabel: 'Video & Motion Track',
-        trackSegHook: 'Hook 0–3s',
-        trackSegCuts: 'Rhythmic Cut',
-        trackSegMotion: 'Motion & Captions',
-        trackSegOutro: 'Outro',
-        trackAudioLabel: 'Audio & SFX Track',
-
-        aboutKicker: 'About & Academic Background',
-        aboutHeading: 'Combining graphic design vision with modern editing rhythm.',
-        aboutLead: 'Combining visual design fundamentals with modern post-production craft to build impactful short-form videos.',
-        credCollabLabel: 'Featured Collaboration',
-        credCollabTitle: 'Worked with Bezangah Ahsan Ansari',
-        credCollabDesc: 'Short-form video editing, precision pacing, dynamic subtitles, and visual polish for maximum viewer retention',
-        credEduLabel: 'Academic Education',
-        credEduTitle: 'Film & Video Editing Student (3rd Semester) — University of Applied Science and Technology, Unit 48',
-        credArtLabel: 'Visual Foundation',
-        credArtTitle: 'Graphic Design Diploma',
-        credArtDesc: 'Foundation in artistic vision, typography, and visual composition',
-        credLangLabel: 'Languages',
-        credLangTitle: 'Persian (Native)',
-        credLangDesc: 'Fluent in English & German',
-
-        aboutCard1Title: 'Short-Form Video & Retention Specialist',
-        aboutCard1Badge: '1-Minute Formats',
-        aboutCard1Body:
-          'Creative editor exclusively focused on producing and editing short-form videos for <span class="text-white font-semibold">Instagram Reels</span>, <span class="text-white font-semibold">YouTube Shorts</span>, and <span class="text-white font-semibold">TikTok</span>. By crafting compelling opening hooks within the very first seconds, controlling energetic pacing, and designing interactive subtitles, I build videos that keep viewers locked in until the final frame.',
-        aboutCard2Title: 'Motion Graphics, Color Grading & Sound Design',
-        aboutCard2Body:
-          'With deep mastery of <span class="text-white font-semibold">Adobe After Effects</span> and <span class="text-white font-semibold">Adobe Photoshop</span>, I elevate projects far beyond basic cuts—delivering custom motion graphics, kinetic typography, creative transitions, 3D visual compositing, cinematic color grading, and atmospheric sound effects synced to speech and music.',
-
-        skillsKicker: 'Skills & Professional Toolkit',
-        skillsHeading: 'Precision-engineering every frame for maximum impact.',
-        skill1Title: 'Adobe After Effects',
-        skill1Desc: 'Advanced motion graphics, kinetic typography, custom transitions, and 3D compositing tailored for modern short-form video.',
-        skill2Title: 'Adobe Photoshop',
-        skill2Desc: 'Thumbnail design, visual compositing, and layered graphic asset preparation for seamless motion integration.',
-        skill3Title: 'Color Grading & Lighting',
-        skill3Desc: 'Contrast balancing, cinematic color tones, and visual consistency across every shot and scene.',
-        skill4Title: 'Sound Design & SFX',
-        skill4Desc: 'Atmospheric sound effects, beat-synced risers/hits, and clean vocal mixing that amplify every cut.',
-        skill5Title: 'Dynamic & Interactive Subtitles',
-        skill5Desc: 'Expressive animated captions matched to the tone of the video to boost readability and watch time.',
-        skill6Title: 'Platform Algorithms & Trends',
-        skill6Desc: 'Deep understanding of Instagram, YouTube Shorts, and TikTok distribution mechanics and emerging viral hooks.',
-
-        showcaseKicker: 'Experience & Portfolio Showcase',
-        showcaseHeading: 'Selected Collaborations & Editing Verticals',
-        showcaseOpenDriveBtn: 'Open Google Drive Folder',
-
-        contactBadge: 'Direct Full-Resolution Delivery',
-        contactHeading: 'Ready to elevate your short-form content',
-        contactBody:
-          'Selected portfolio videos are hosted directly in full original resolution on Google Drive so you can evaluate image sharpness, editing rhythm, and sound design without social media compression.',
-        contactDriveCta: 'View Samples on Google Drive',
-        contactTelegramLabel: 'Telegram (Fastest Response)',
-        contactTelegramOpen: 'Open Telegram',
-        contactTelegramCopy: 'Copy Handle',
-        contactEmailLabel: 'Email',
-        contactEmailCopy: 'Copy Email',
-        contactPhoneLabel: 'Direct Phone',
-        contactPhoneCopy: 'Copy Number',
-        contactDriveArchiveLabel: 'Portfolio Archive',
-        contactDriveArchiveTitle: 'Google Drive Folder (Original Quality)',
-        contactDriveArchiveArrow: 'Open →',
-
-        footerName: 'Hassan Taghizadeh',
-        footerRole: 'Short-Form Video Editor & Motion Designer',
-        footerDrive: 'Google Drive',
-        footerTelegram: 'Telegram',
-
-        cardViewDefault: 'Watch Sample',
-        cardRequestFile: 'Request Original File →',
-
-        toastLangSwitched: 'Language switched to English',
-        toastEmailCopied: 'Email copied: hesentaqi@gmail.com',
-        toastPhoneCopied: 'Phone copied: 09394150290',
-        toastTelegramCopied: 'Telegram handle copied: @noah_xcx',
-      },
-    };
-
-    // Interactive Retention Timeline Phases (Bilingual)
-    const TIMELINE_PHASES = {
-      hook: {
-        timecode: '00:00 — 00:03',
-        fa: {
-          badge: 'قفل توجه در ۳ ثانیه اول',
-          desc: 'ایجاد قلاب بصری و کلامی قدرتمند در ثانیه‌های نخست همراه با حرکت دوربین، تایپوگرافی سریع و ضربه صوتی برای جلوگیری از رد کردن ویدیو.',
-        },
-        en: {
-          badge: '3-Second Scroll Stop',
-          desc: 'Crafting an immediate visual and verbal hook in the opening seconds with camera motion, punchy kinetic typography, and audio impact to stop viewers from scrolling.',
-        },
-      },
-      pacing: {
-        timecode: '00:03 — 00:25',
-        fa: {
-          badge: 'ریتم و سینک با ضرباهنگ',
-          desc: 'کات‌های تند و دقیق هم‌گام با ضرباهنگ موسیقی و ریتم کلام، همراه با تغییر زاویه و زوم‌های کنترل‌شده برای حفظ انرژی تصویر.',
-        },
-        en: {
-          badge: 'Beat-Matched Pacing',
-          desc: 'Tight, energetic cuts locked to vocal cadence and music beats, paired with controlled zooms and angle shifts to keep momentum high.',
-        },
-      },
-      motion: {
-        timecode: '00:25 — 00:48',
-        fa: {
-          badge: 'افتر افکت و زیرنویس پویا',
-          desc: 'اجرای المان‌های موشن گرافیک، ترنزیشن‌های نرم و زیرنویس‌های تعاملی خوانا که کلیدواژه‌های مهم را برجسته می‌کنند.',
-        },
-        en: {
-          badge: 'After Effects & Dynamic Captions',
-          desc: 'Custom motion graphics, seamless transitions, and interactive readable subtitles that highlight key takeaways without cluttering the frame.',
-        },
-      },
-      sound: {
-        timecode: '00:48 — 01:00',
-        fa: {
-          badge: 'میکس صدا و جمع‌بندی نهایی',
-          desc: 'لایه چینی افکت‌های صوتی فضاساز (SFX)، اصلاح رنگ نهایی و جمع‌بندی ضربه‌دار برای افزایش واچ‌تایم و تعامل در پایان ویدیو.',
-        },
-        en: {
-          badge: 'SFX Layering & Loop Finish',
-          desc: 'Atmospheric sound design, final cinematic color grade, and a sharp closing payoff engineered to boost completion rate and replay loops.',
-        },
-      },
-    };
-
-    // Bilingual Built-in Experience & Featured Google Drive Portfolio Cards
     const DEFAULT_PROJECTS = [
       {
-        id: 'drive-featured',
+        id: 'drive-main',
+        tag: 'آرشیو اصلی • کیفیت اورجینال',
+        title: 'پوشه نمونه‌کارها و ریلزها در گوگل درایو',
+        desc: 'مشاهده مستقیم فایل‌های منتخب با کیفیت اصلی برای بررسی دقیق ریتم تدوین، موشن‌گرافیک After Effects، ساب‌تایتل داینامیک و طراحی صدا.',
+        url: GOOGLE_DRIVE_URL,
+        ctaLabel: 'مشاهده در گوگل درایو',
         isDefault: true,
         isFeatured: true,
-        url: GOOGLE_DRIVE_PORTFOLIO_URL,
-        fa: {
-          tag: 'ویژه • کیفیت اصلی بدون فشرده‌سازی',
-          title: 'آرشیو کامل نمونه‌کارها در گوگل درایو',
-          desc: 'فایل ویدیوهای منتخب نمونه‌کار به‌صورت مستقیم و با کیفیت اصلی در گوگل درایو قرار داده شده‌اند تا کیفیت تصویر، ریتم تدوین و صداگذاری با دقت کامل قابل ارزیابی باشد.',
-          ctaLabel: 'مشاهده پوشه گوگل درایو',
-        },
-        en: {
-          tag: 'Featured • Full Uncompressed Resolution',
-          title: 'Complete Showreel & Raw Samples on Google Drive',
-          desc: 'Selected portfolio videos are hosted directly in original resolution on Google Drive so you can inspect image sharpness, editing pacing, and sound design with complete precision.',
-          ctaLabel: 'Open Google Drive Folder',
-        },
       },
       {
-        id: 'collab-bezangah',
+        id: 'bezangah-ansari',
+        tag: 'همکاری اجرایی • کوتاه و ریلز',
+        title: 'همکاری با بزنگاه احسان انصاری',
+        desc: 'تجربه همکاری در تولید و تدوین محتوای کوتاه با تمرکز بر قلاب آغازین قوی، کات‌های ریتمیک، زیرنویس خوانا و حفظ توجه مخاطب.',
+        url: GOOGLE_DRIVE_URL,
+        ctaLabel: 'دیدن نمونه‌ها در درایو',
         isDefault: true,
-        url: GOOGLE_DRIVE_PORTFOLIO_URL,
-        fa: {
-          tag: 'همکاری شاخص • ویدیوهای کوتاه',
-          title: 'همکاری با بزنگاه احسان انصاری',
-          desc: 'تدوین ویدیوهای کوتاه، ریتم‌سازی دقیق، زیرنویس‌های داینامیک و موشن گرافیک برای افزایش نگهداشت مخاطب و ارتقای کیفیت بصری محتوا.',
-          ctaLabel: 'مشاهده نمونه‌ها در درایو',
-        },
-        en: {
-          tag: 'Featured Collaboration • Short-Form',
-          title: 'Worked with Bezangah Ahsan Ansari',
-          desc: 'Edited short-form vertical videos with tight retention pacing, dynamic subtitles, and motion polish designed to elevate audience engagement and visual storytelling.',
-          ctaLabel: 'Watch Samples on Drive',
-        },
       },
       {
-        id: 'exp-creators',
+        id: 'psych-edu',
+        tag: 'پیج‌های آموزشی و روانشناسی',
+        title: 'تدوین تخصصی محتوای آموزشی و تحلیلی',
+        desc: 'تدوین ویدیوهای کوتاه و تحلیلی برای پیج‌های روانشناسی با لحن دقیق، زیرنویس‌های داینامیک و کات‌های تمیز برای انتقال مؤثر پیام.',
+        url: GOOGLE_DRIVE_URL,
+        ctaLabel: 'دیدن نمونه‌ها در درایو',
         isDefault: true,
-        url: GOOGLE_DRIVE_PORTFOLIO_URL,
-        fa: {
-          tag: 'یوتیوب شورتس و اینستاگرام ریلز',
-          title: 'همکاری با تولیدکنندگان محتوا و یوتیوبرها',
-          desc: 'تدوین ویدیوهای یک‌دقیقه‌ای با تمرکز بر هوک قدرتمند ثانیه‌های آغازین، کنترل ضرباهنگ، کات‌های دقیق کلامی و الصاق افکت‌های صوتی متناسب برای نگهداشت حداکثری مخاطب.',
-          ctaLabel: 'مشاهده نمونه‌ها در درایو',
-        },
-        en: {
-          tag: 'YouTube Shorts & Instagram Reels',
-          title: 'Content Creators & YouTubers Collaboration',
-          desc: 'Editing 1-minute vertical videos built around high-impact opening hooks, vocal-synced cuts, and tailored sound effects to maximize viewer retention.',
-          ctaLabel: 'Watch Samples on Drive',
-        },
       },
       {
-        id: 'exp-psychology',
+        id: 'creators-lab',
+        tag: 'کریتورها و آزمایشگاه ترند',
+        title: 'همکاری با تولیدکنندگان محتوا و تست فرمت‌های وایرال',
+        desc: 'تولید و تدوین مستمر ویدیوهای کوتاه برای یوتیوبرها و پیج‌های سوشال همراه با رصد ترندهای صوتی و تکنیک‌های روز افتر افکت.',
+        url: GOOGLE_DRIVE_URL,
+        ctaLabel: 'دیدن نمونه‌ها در درایو',
         isDefault: true,
-        url: GOOGLE_DRIVE_PORTFOLIO_URL,
-        fa: {
-          tag: 'محتوای آموزشی و تحلیلی',
-          title: 'تدوین تخصصی برای پیج روانشناسی',
-          desc: 'تدوین محتوای آموزشی و تحلیلی با رعایت لحن استاندارد، تولید زیرنویس‌های داینامیک خوانا و کات‌های تمیز جهت انتقال مؤثر پیام‌های تخصصی در چارچوب یک دقیقه.',
-          ctaLabel: 'مشاهده نمونه‌ها در درایو',
-        },
-        en: {
-          tag: 'Educational & Analytical Content',
-          title: 'Specialized Editing for Psychology Page',
-          desc: 'Editing analytical and educational content with balanced tone, clean cuts, and legible kinetic subtitles that communicate complex ideas clearly within 60 seconds.',
-          ctaLabel: 'Watch Samples on Drive',
-        },
-      },
-      {
-        id: 'exp-lab',
-        isDefault: true,
-        url: GOOGLE_DRIVE_PORTFOLIO_URL,
-        fa: {
-          tag: 'تحقیق و توسعه • افتر افکت',
-          title: 'پروژه‌های شخصی و تست فرمت‌های وایرال',
-          desc: 'طراحی و اجرای مستمر ویدیوهای فردی با هدف آزمایش تکنیک‌های روز افتر افکت، ترندهای صوتی و بهینه‌سازی نرخ نگهداشت مخاطب بر اساس بازخورد پلتفرم‌ها.',
-          ctaLabel: 'مشاهده نمونه‌ها در درایو',
-        },
-        en: {
-          tag: 'R&D • After Effects Lab',
-          title: 'Personal Projects & Viral Format Testing',
-          desc: 'Continuously designing and editing independent videos to test emerging After Effects techniques, trending audio formats, and audience retention benchmarks.',
-          ctaLabel: 'Watch Samples on Drive',
-        },
       },
     ];
 
-    function t(key) {
-      return (I18N[currentLang] && I18N[currentLang][key]) || key;
-    }
+    const DEFAULT_BIO =
+      'من حسن تقی‌زاده هستم؛ ادمین اینستاگرام، تدوینگر تخصصی ریلز و شورت‌فرم و موشن دیزاینر. با ترکیب هوک‌های جذب مخاطب در ثانیه‌های اول، تقویم محتوایی هدفمند، تدوین ریتمیک با After Effects و طراحی بصری با Photoshop، پیج را از تولید محتوای پراکنده به رشد مداوم بازدید، تعامل و مخاطب واقعی می‌رسانم.';
 
-    // Apply active language across HTML attributes, static elements, modals, timeline & cards
-    function applyLanguage(lang, announce = false) {
-      currentLang = lang === 'en' ? 'en' : 'fa';
+    const STORAGE_PROJECTS_KEY = 'ht_fa_ig_admin_projects_v1';
+    const STORAGE_BIO_KEY = 'ht_fa_ig_admin_bio_v1';
 
-      const htmlEl = document.documentElement;
-      htmlEl.setAttribute('lang', currentLang);
-      // Keep structural grid/header positions anchored while each text block gets proper script direction
-      htmlEl.setAttribute('dir', 'rtl');
-      document.title = t('pageTitle');
+    const PACKAGES = {
+      'reel-pack': {
+        badge: 'REELS & MOTION',
+        title: 'تولید ریلزهای وایرال، موشن و کاور اختصاصی',
+        bullets: [
+          'طراحی هوک ثانیه‌های اول و سناریونویسی کوتاه و ضربتی',
+          'تدوین با After Effects، ساب‌تایتل داینامیک، کالر گرید و ساند دیزاین',
+          'طراحی کاور حرفه‌ای و هماهنگ با هویت بصری پیج',
+        ],
+      },
+      'full-admin': {
+        badge: 'FULL ADMIN',
+        title: 'مدیریت کامل محتوا و رشد پیج اینستاگرام',
+        bullets: [
+          'چیدمان تقویم محتوایی و سناریونویسی هوک‌های آغازین',
+          'تدوین ریلزهای ریتمیک با After Effects، ساند دیزاین و ساب‌تایتل داینامیک',
+          'طراحی کاور، استوری‌های تعاملی و مدیریت تعامل و ترندها',
+        ],
+      },
+      'custom-audit': {
+        badge: 'AUDIT & CUSTOM',
+        title: 'بررسی وضعیت پیج و همکاری پروژه‌ای / مشاوره',
+        bullets: [
+          'نقد و بررسی ریتنشن، هوک‌ها، کاورها و چیدمان محتوای فعلی پیج',
+          'تدوین نمونه‌آزمایشی یا پکیج سفارشی متناسب با هدف برند یا کریتور',
+          'پشتیبانی مستقیم و تحویل فایل‌ها با کیفیت اصلی',
+        ],
+      },
+    };
 
-      const textDir = currentLang === 'fa' ? 'rtl' : 'ltr';
-      const textAlignClass = currentLang === 'fa' ? 'text-right' : 'text-left';
+    let selectedNiche = 'آموزشی و روانشناسی';
+    let selectedPkg = 'full-admin';
+    let customProjects = [];
+    let toastTimer = null;
 
-      // Update Toggle Pill Active Visuals
-      const pillFa = document.getElementById('langPillFa');
-      const pillEn = document.getElementById('langPillEn');
-      if (pillFa && pillEn) {
-        if (currentLang === 'fa') {
-          pillFa.className = 'px-2.5 py-1 rounded-full bg-brand-600 text-white font-fa transition';
-          pillEn.className = 'px-2.5 py-1 rounded-full text-zinc-400 hover:text-white font-en transition';
-        } else {
-          pillEn.className = 'px-2.5 py-1 rounded-full bg-brand-600 text-white font-en transition';
-          pillFa.className = 'px-2.5 py-1 rounded-full text-zinc-400 hover:text-white font-fa transition';
-        }
-      }
-
-      // Update all data-i18n text nodes with script direction without shifting layout columns
-      document.querySelectorAll('[data-i18n]').forEach((el) => {
-        const key = el.getAttribute('data-i18n');
-        const val = t(key);
-        if (key === 'aboutCard1Body' || key === 'aboutCard2Body') {
-          el.innerHTML = val;
-        } else {
-          el.textContent = val;
-        }
-
-        if (!el.hasAttribute('dir') || el.dataset.autoDir === 'true') {
-          el.setAttribute('dir', textDir);
-          el.dataset.autoDir = 'true';
-        }
-      });
-
-      // Apply directional flow to main text containers while keeping grid cards stationary
-      document.querySelectorAll('main section, footer').forEach((block) => {
-        block.setAttribute('dir', textDir);
-      });
-
-      // Set Locked Hero Bio for Active Language
-      const heroBioEl = document.getElementById('heroBioDisplay');
-      heroBioEl.textContent = t('heroDefaultBio');
-      heroBioEl.setAttribute('dir', textDir);
-
-      // Refresh Interactive Timeline & Showcase Cards
-      selectTimelinePhase(activePhaseKey);
-      renderProjects();
-
-      try {
-        localStorage.setItem(STORAGE_LANG_KEY, currentLang);
-      } catch {}
-
-      if (announce) {
-        showToast(t('toastLangSwitched'));
-      }
-    }
-
-    function toggleLanguage() {
-      const nextLang = currentLang === 'fa' ? 'en' : 'fa';
-      const wrapper = document.getElementById('pageTransitionWrapper');
-
-      if (!wrapper) {
-        applyLanguage(nextLang, true);
-        return;
-      }
-
-      if (langTransitionTimer) clearTimeout(langTransitionTimer);
-      wrapper.classList.add('lang-switching');
-
-      langTransitionTimer = setTimeout(() => {
-        applyLanguage(nextLang, true);
-        requestAnimationFrame(() => {
-          wrapper.classList.remove('lang-switching');
-        });
-      }, 170);
-    }
-
-    // Interactive Timeline Preview Handler
-    function selectTimelinePhase(phaseKey) {
-      const phaseObj = TIMELINE_PHASES[phaseKey] || TIMELINE_PHASES.hook;
-      activePhaseKey = phaseKey in TIMELINE_PHASES ? phaseKey : 'hook';
-
-      const localized = phaseObj[currentLang] || phaseObj.fa;
-      document.getElementById('timecodeDisplay').textContent = phaseObj.timecode;
-      document.getElementById('activePhaseBadge').textContent = localized.badge;
-      document.getElementById('phaseDescription').textContent = localized.desc;
-
-      document.querySelectorAll('.phase-btn').forEach((btn) => {
-        btn.classList.remove('bg-brand-600/30', 'border-brand-400/50', 'text-white');
-        btn.classList.add('bg-white/[0.03]', 'border-white/10', 'text-zinc-400');
-      });
-
-      const activeBtn = document.getElementById(`phaseBtn-${activePhaseKey}`);
-      if (activeBtn) {
-        activeBtn.classList.remove('bg-white/[0.03]', 'border-white/10', 'text-zinc-400');
-        activeBtn.classList.add('bg-brand-600/30', 'border-brand-400/50', 'text-white');
-      }
-
-      renderWaveform(activePhaseKey);
-    }
-
-    function renderWaveform(seed = 'hook') {
-      const container = document.getElementById('waveformContainer');
-      if (!container) return;
-
-      const heightsMap = {
-        hook: [35, 88, 96, 62, 48, 92, 76, 42, 68, 84, 52, 72, 90, 56, 42, 78, 86, 60, 46, 72, 50, 82, 66, 42],
-        pacing: [62, 78, 52, 92, 86, 46, 95, 72, 56, 88, 92, 60, 48, 84, 76, 52, 90, 68, 74, 86, 58, 72, 80, 52],
-        motion: [48, 72, 84, 66, 90, 78, 54, 86, 92, 64, 50, 82, 88, 60, 74, 94, 70, 56, 84, 78, 62, 88, 72, 48],
-        sound: [52, 68, 80, 84, 72, 88, 94, 82, 70, 76, 86, 92, 78, 66, 84, 96, 88, 74, 68, 82, 90, 76, 64, 56],
-      };
-
-      const bars = heightsMap[seed] || heightsMap.hook;
-      container.innerHTML = bars
-        .map(
-          (h, idx) => `
-          <span
-            class="wave-bar flex-1 rounded-full ${idx < 6 ? 'bg-brand-400' : 'bg-brand-600/65'}"
-            style="height: ${h}%;"
-          ></span>
-        `
-        )
-        .join('');
-    }
-
-    // Toast Notification
     function showToast(msg) {
       const banner = document.getElementById('toastBanner');
       const text = document.getElementById('toastMessage');
       if (!banner || !text) return;
-
       text.textContent = msg;
       banner.classList.remove('hidden');
       banner.classList.add('flex');
-
       if (toastTimer) clearTimeout(toastTimer);
       toastTimer = setTimeout(() => {
         banner.classList.add('hidden');
@@ -1273,7 +819,6 @@
       }, 3000);
     }
 
-    // Clipboard Helpers
     function copyText(value, successMsg) {
       const temp = document.createElement('textarea');
       temp.value = value;
@@ -1282,26 +827,67 @@
       temp.style.opacity = '0';
       document.body.appendChild(temp);
       temp.select();
-
       try {
         document.execCommand('copy');
         showToast(successMsg);
       } catch {
-        showToast(value);
+        showToast('کپی شد: ' + value);
       }
       document.body.removeChild(temp);
     }
 
-    function copyEmailAction() {
-      copyText('hesentaqi@gmail.com', t('toastEmailCopied'));
+    function selectNiche(btn) {
+      selectedNiche = btn.getAttribute('data-niche') || 'آموزشی و روانشناسی';
+      document.querySelectorAll('.niche-btn').forEach((el) => {
+        el.classList.remove('bg-brand-600/25', 'border-brand-400/50', 'text-white');
+        el.classList.add('bg-white/[0.03]', 'border-white/10', 'text-zinc-300');
+      });
+      btn.classList.remove('bg-white/[0.03]', 'border-white/10', 'text-zinc-300');
+      btn.classList.add('bg-brand-600/25', 'border-brand-400/50', 'text-white');
+      updateBriefPreview();
     }
 
-    function copyPhoneAction() {
-      copyText('09394150290', t('toastPhoneCopied'));
+    function selectPackage(pkgKey) {
+      if (!PACKAGES[pkgKey]) return;
+      selectedPkg = pkgKey;
+      const pkg = PACKAGES[pkgKey];
+
+      document.getElementById('pkgBadge').textContent = pkg.badge;
+      document.getElementById('pkgTitle').textContent = pkg.title;
+      document.getElementById('pkgDeliverables').innerHTML = pkg.bullets
+        .map(
+          (b) =>
+            `<li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-400 mt-2 shrink-0"></span><span>${escapeHtml(b)}</span></li>`
+        )
+        .join('');
+
+      document.querySelectorAll('.pkg-btn').forEach((el) => {
+        const isCurrent = el.getAttribute('data-pkg') === pkgKey;
+        el.classList.toggle('bg-brand-600/25', isCurrent);
+        el.classList.toggle('border-brand-400/50', isCurrent);
+        el.classList.toggle('text-white', isCurrent);
+        el.classList.toggle('bg-white/[0.03]', !isCurrent);
+        el.classList.toggle('border-white/10', !isCurrent);
+        el.classList.toggle('text-zinc-300', !isCurrent);
+      });
+
+      updateBriefPreview();
     }
 
-    function copyTelegramAction() {
-      copyText('@noah_xcx', t('toastTelegramCopied'));
+    function getFormattedBrief() {
+      const pkgLabel = PACKAGES[selectedPkg]?.title || 'مدیریت پیج اینستاگرام';
+      const note = document.getElementById('pageHandleInput')?.value.trim();
+      const notePart = note ? ` توضیح/آیدی: ${note}.` : '';
+      return `سلام حسن جان، برای پیج «${selectedNiche}» علاقه‌مند به همکاری در بخش «${pkgLabel}» هستم.${notePart} ممنون می‌شم جزئیات و شرایط شروع کار رو بفرمایید.`;
+    }
+
+    function updateBriefPreview() {
+      const el = document.getElementById('briefTextPreview');
+      if (el) el.textContent = getFormattedBrief();
+    }
+
+    function copyBriefText() {
+      copyText(getFormattedBrief(), 'متن بریف همکاری کپی شد!');
     }
 
     function escapeHtml(str) {
@@ -1324,39 +910,33 @@
       }
     }
 
-    // Load Saved Language Preference
     function loadSavedData() {
       try {
-        const savedLang = localStorage.getItem(STORAGE_LANG_KEY);
-        if (savedLang === 'en' || savedLang === 'fa') {
-          currentLang = savedLang;
+        const rawProj = localStorage.getItem(STORAGE_PROJECTS_KEY);
+        customProjects = rawProj ? JSON.parse(rawProj) : [];
+        if (!Array.isArray(customProjects)) customProjects = [];
+      } catch {
+        customProjects = [];
+      }
+
+      try {
+        const savedBio = localStorage.getItem(STORAGE_BIO_KEY);
+        if (savedBio && savedBio.trim()) {
+          document.getElementById('heroBioDisplay').textContent = savedBio.trim();
         }
       } catch {}
     }
 
-    // Render Read-Only Bilingual Showcase Cards
     function renderProjects() {
       const grid = document.getElementById('projectsGrid');
       if (!grid) return;
 
-      const allItems = DEFAULT_PROJECTS.map((item) => {
-        const localized = item[currentLang] || item.fa;
-        return {
-          id: item.id,
-          isFeatured: Boolean(item.isFeatured),
-          url: item.url,
-          tag: localized.tag,
-          title: localized.title,
-          desc: localized.desc,
-          ctaLabel: localized.ctaLabel,
-        };
-      });
-
+      const allItems = [...customProjects, ...DEFAULT_PROJECTS];
       grid.innerHTML = allItems
         .map(
           (item) => `
           <article class="glass-card rounded-2xl p-6 flex flex-col justify-between gap-5 ${
-            item.isFeatured ? 'border-brand-500/45 bg-gradient-to-br from-brand-900/20 via-white/[0.03] to-transparent' : ''
+            item.isFeatured ? 'border-brand-500/45 bg-gradient-to-bl from-brand-900/20 via-white/[0.03] to-transparent' : ''
           }">
             <div class="space-y-3">
               <div class="flex items-center justify-between gap-2">
@@ -1368,7 +948,11 @@
                   <span class="w-1.5 h-1.5 rounded-full bg-brand-400"></span>
                   ${escapeHtml(item.tag)}
                 </span>
-                <span dir="ltr" class="text-[11px] font-mono text-zinc-500">${item.isFeatured ? 'DRIVE' : '09:16'}</span>
+                ${
+                  !item.isDefault
+                    ? `<button type="button" onclick="deleteCustomProject('${escapeHtml(item.id)}')" class="text-xs text-zinc-500 hover:text-red-400 transition cursor-pointer">حذف</button>`
+                    : `<span class="text-[11px] font-mono text-zinc-500">9:16</span>`
+                }
               </div>
 
               <h3 class="font-display font-bold text-lg text-white leading-snug">
@@ -1383,17 +967,15 @@
             <div class="pt-3 border-t border-white/[0.06] flex items-center justify-between">
               ${
                 item.url
-                  ? `<a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-300 hover:text-white transition">
-                       <span>${escapeHtml(item.ctaLabel || t('cardViewDefault'))}</span>
-                       <svg class="w-3.5 h-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                         <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                       </svg>
+                  ? `<a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-300 hover:text-white transition">
+                       <span>${escapeHtml(item.ctaLabel || 'مشاهده نمونه‌کار')}</span>
+                       <span>←</span>
                      </a>`
                   : `<a href="#contact" class="inline-flex items-center gap-1.5 text-xs font-medium text-zinc-300 hover:text-brand-300 transition">
-                       <span>${escapeHtml(t('cardRequestFile'))}</span>
+                       <span>درخواست فایل مستقیم ←</span>
                      </a>`
               }
-              <span dir="ltr" class="text-[11px] font-mono text-zinc-500">HT POST</span>
+              <span class="text-[11px] font-mono text-zinc-500">HT POST</span>
             </div>
           </article>
         `
@@ -1401,9 +983,101 @@
         .join('');
     }
 
+    function openBioEditorModal() {
+      document.getElementById('bioTextarea').value = document.getElementById('heroBioDisplay').textContent.trim();
+      const m = document.getElementById('bioModal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function closeBioEditorModal() {
+      const m = document.getElementById('bioModal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    function saveCustomBio() {
+      const val = document.getElementById('bioTextarea').value.trim();
+      if (!val) return;
+      document.getElementById('heroBioDisplay').textContent = val;
+      try {
+        localStorage.setItem(STORAGE_BIO_KEY, val);
+      } catch {}
+      closeBioEditorModal();
+      showToast('متن معرفی ذخیره شد!');
+    }
+
+    function resetDefaultBio() {
+      document.getElementById('heroBioDisplay').textContent = DEFAULT_BIO;
+      try {
+        localStorage.removeItem(STORAGE_BIO_KEY);
+      } catch {}
+      closeBioEditorModal();
+      showToast('متن پیش‌فرض بازگردانی شد.');
+    }
+
+    function openProjectModal() {
+      document.getElementById('projTag').value = '';
+      document.getElementById('projTitle').value = '';
+      document.getElementById('projDesc').value = '';
+      document.getElementById('projUrl').value = '';
+      const m = document.getElementById('projectModal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function closeProjectModal() {
+      const m = document.getElementById('projectModal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    function handleAddProject(e) {
+      e.preventDefault();
+      const tag = document.getElementById('projTag').value.trim();
+      const title = document.getElementById('projTitle').value.trim();
+      const desc = document.getElementById('projDesc').value.trim();
+      const url = sanitizeUrl(document.getElementById('projUrl').value.trim());
+      if (!tag || !title || !desc) return;
+
+      customProjects.unshift({
+        id: 'custom-' + Date.now(),
+        tag,
+        title,
+        desc,
+        url,
+        isDefault: false,
+      });
+
+      try {
+        localStorage.setItem(STORAGE_PROJECTS_KEY, JSON.stringify(customProjects));
+      } catch {}
+
+      renderProjects();
+      closeProjectModal();
+      showToast('نمونه‌کار جدید اضافه شد!');
+    }
+
+    function deleteCustomProject(id) {
+      customProjects = customProjects.filter((p) => p.id !== id);
+      try {
+        localStorage.setItem(STORAGE_PROJECTS_KEY, JSON.stringify(customProjects));
+      } catch {}
+      renderProjects();
+      showToast('مورد انتخاب‌شده حذف شد.');
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeBioEditorModal();
+        closeProjectModal();
+      }
+    });
+
     window.addEventListener('DOMContentLoaded', () => {
       loadSavedData();
-      applyLanguage(currentLang, false);
+      updateBriefPreview();
+      renderProjects();
     });
   </script>
 </body>
